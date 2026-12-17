@@ -8960,7 +8960,7 @@
         "freshness": "established",
         "usage": 18,
         "recommend": "not_recommended",
-        "description": "Apply a googly eyes effect to faces in a reference video using the fast LTX-2.3 model with the Googly Eyes LoRA. Input a video containing faces, and optionally describe the desired style to guide the edit. The model outputs a video with the playful effect applied.",
+        "description": "LTX 2.3 LoRA that makes anyone in the input video have Googly Eyes. This workflow utilizes the Googlyeyes LTX 2.3 LoRA by TheBurgstall",
         "io": {
           "inputs": ["video: Input reference video containing faces to apply the effect"],
           "outputs": ["video: Output video with googly eyes effect applied"]
@@ -10226,7 +10226,7 @@
         "freshness": "established",
         "usage": 120,
         "recommend": "low",
-        "description": "Use the LTX‑2.3 Video Outpainting IC LoRA to expand any input video in any direction. Set the target aspect ratio and optionally guide with a text prompt. The fast LTX‑2.3 model generates an outpainted video with an extended canvas.",
+        "description": "Video Outpainting using the LTX 2.3 Video Outpainting IC LoRA. Expand your video in any direction!",
         "io": {
           "inputs": ["video: Input video to be outpainted"],
           "outputs": ["video: Outpainted video with expanded canvas"]
@@ -10631,7 +10631,7 @@
         "freshness": "established",
         "usage": 71,
         "recommend": "low",
-        "description": "Upload an input video and a text prompt specifying the object to remove (e.g., \"Remove the red car from the foreground\"). The fast, high-quality LTX-2.3 model, designed for fast video generation with native audio and start/end frame support, applies the Obscura Remova LoRA to erase the target from every frame, outputting a clean edited video.",
+        "description": "Upload an input video and prompt for the object to get removed from the video's foreground.",
         "io": {
           "inputs": ["video: Input video containing the object to remove", "text: Text prompt specifying which object to remove (e.g. 'Remove the {object} from the foreground.')"],
           "outputs": ["video: Output video with the object removed"]
@@ -11081,7 +11081,7 @@
         "freshness": "established",
         "usage": 31,
         "recommend": "not_recommended",
-        "description": "Restore archival footage in one click with this LTX 2.3 workflow using the Dearchive LoRA. Upload old or degraded archival video, and the fast Lightricks model outputs a restored version with video editing and LoRA techniques.",
+        "description": "Upload an input video or archival footage and restore it with 1 click.",
         "io": {
           "inputs": ["video: Input archival video footage to restore"],
           "outputs": ["video: Restored video footage"]
@@ -11354,7 +11354,7 @@
         "freshness": "established",
         "usage": 15,
         "recommend": "not_recommended",
-        "description": "This workflow removes subtitles or text from an input video using an LTX 2.3 LoRA. It leverages the fast, high-quality video generation capabilities of LTX 2.3 to inpaint subtitle regions, preserving underlying content and outputting a clean video without text.",
+        "description": "Upload an input video with subtitles or text occlusions and remove the text elements with one click.",
         "io": {
           "inputs": ["video: Input video with subtitles or text to remove"],
           "outputs": ["video: Output video with subtitles removed"]
@@ -11372,7 +11372,7 @@
         "freshness": "established",
         "usage": 25,
         "recommend": "not_recommended",
-        "description": "This workflow uses a fast LTX-2.3 LoRA to remove watermarks from an input video with one click. You provide a video containing watermarks, and the workflow outputs a clean, watermark-free version. It is a purpose-built video editing example, applying the model’s strengths to a specific content removal task.",
+        "description": "Upload an input video with watermarks and remove them with one click",
         "io": {
           "inputs": ["video: Input video with watermarks to remove"],
           "outputs": ["video: Output video with watermarks removed"]
