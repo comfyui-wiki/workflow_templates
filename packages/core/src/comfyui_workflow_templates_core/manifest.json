@@ -6145,7 +6145,7 @@
       "assets": [
         {
           "filename": "index.mcp.json",
-          "sha256": "eeb539159f6cf55ad80dd56df70228f42cea0eb08df0e86965ac6ade63a482a7"
+          "sha256": "04074ceb03572e356acf2f086b8c1c30b15e103b68fd62afd5dfbf19fe836403"
         }
       ],
       "cdn": {
@@ -6582,7 +6582,7 @@
       "assets": [
         {
           "filename": "template_ltx2_3_style_transition.json",
-          "sha256": "5e4585aa7755fab24d57c50e06b893725f97d886161f7b27da01cad5870dc6b7"
+          "sha256": "95af5d8ae146071519ff49302cb416c269e44a5a7da7efd60ecef412d213a466"
         },
         {
           "filename": "template_ltx2_3_style_transition-1.webp",
@@ -7854,7 +7854,7 @@
       "assets": [
         {
           "filename": "video_ltx2_3_flf2v.json",
-          "sha256": "c242ae122d6d8b41b0279b6760697176aadfaf90e870365079fef42e2924d9c0"
+          "sha256": "05cc75513d9428b6043a87008fca1a501ea6b0c42403d014dbf476ec089a6061"
         },
         {
           "filename": "video_ltx2_3_flf2v-1.webp",
@@ -7872,7 +7872,7 @@
       "assets": [
         {
           "filename": "video_ltx2_3_i2v.json",
-          "sha256": "a961e6b45e4cd8cb13c88a748660dd3b6fe635b6ef0921c4f888495d0ae37be2"
+          "sha256": "4e6fd85704b6b0feba61b709bed6ee8da1742536f515020d26d1ad19ba7fd041"
         },
         {
           "filename": "video_ltx2_3_i2v-1.webp",
@@ -7890,7 +7890,7 @@
       "assets": [
         {
           "filename": "video_ltx2_3_ia2v.json",
-          "sha256": "7753d59fe50ef03a6f6c9da6067191c9bbc288906befc567ec7585384c634e1f"
+          "sha256": "3711b314bd50f7b51cf80ac3f1294e2f0576a31a86b4c951418d99aa49a97447"
         },
         {
           "filename": "video_ltx2_3_ia2v-1.webp",
@@ -7908,7 +7908,7 @@
       "assets": [
         {
           "filename": "video_ltx2_3_ic_lora.json",
-          "sha256": "ed2a66bcbe12f2e57dd80cab46dfaef7d51cb54837b9c782cae8fdd8e72ccfe2"
+          "sha256": "2788673633b0a0878ebd2ab3be8582c36c7f0d02709a0cb50f756023a27749c9"
         },
         {
           "filename": "video_ltx2_3_ic_lora-1.webp",
@@ -7930,7 +7930,7 @@
       "assets": [
         {
           "filename": "video_ltx2_3_id_lora.json",
-          "sha256": "2e00b5d588fa35904dea6a05cf695aeba59c2dd9728218c282e75f5c073421eb"
+          "sha256": "3cd6367bce2db82abc3764edbbea7b4600b50c40113d04a88f9b126b1a606b43"
         },
         {
           "filename": "video_ltx2_3_id_lora-1.webp",
@@ -7948,7 +7948,7 @@
       "assets": [
         {
           "filename": "video_ltx2_3_t2v.json",
-          "sha256": "163ba663b891a1315fddbfd84f9f492bc887ba9e84bded421812b5f78a7ef4f0"
+          "sha256": "cb7cbddac4e35743e8fa0a343c031ec06879b402bf53cf3b98d8dd24c7bdbd7c"
         },
         {
           "filename": "video_ltx2_3_t2v-1.webp",
@@ -10490,7 +10490,7 @@
       "assets": [
         {
           "filename": "template_ltx2_3_ic_lora_ingredients.json",
-          "sha256": "2d1cf56c88e3bbe4549eaf138979a4735714b5563a4b137c9a26a1b026915f57"
+          "sha256": "d78645ab185181bd582babb1cc3447b3bf5d9deefa9f996f39d78ab11c74d6fc"
         },
         {
           "filename": "template_ltx2_3_ic_lora_ingredients-1.webp",
