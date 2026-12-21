@@ -1068,40 +1068,6 @@
         "username": "ComfyUI"
       },
       {
-        "name": "3d_direct3d_v3_refine",
-        "title": "3D Direct3D V3 Refine",
-        "description": "Auto-built draft from the 3d_direct3d_v3_refine template.",
-        "mediaType": "image",
-        "mediaSubtype": "webp",
-        "tags": ["متن به تصویر"],
-        "models": ["FLUX 3 Image"],
-        "minComfyUIVersion": "0.44.0",
-        "date": "2026-10-15",
-        "openSource": true,
-        "size": 0,
-        "usage": 0,
-        "searchRank": 0,
-        "username": "ComfyUI",
-        "io": {
-          "inputs": [
-            {
-              "nodeId": 1,
-              "nodeType": "LoadImage",
-              "file": "3d_direct3d_v3_refine_input.png",
-              "mediaType": "image"
-            },
-            {
-              "nodeId": 4,
-              "nodeType": "Load3DAdvanced",
-              "file": "3d_direct3d_v3_refine_input.obj",
-              "mediaType": "3d"
-            }
-          ]
-        },
-        "logos": [],
-        "thumbnail": ["output/3d_direct3d_v3_refine.glb"]
-      },
-      {
         "name": "api_kling4_image_edit",
         "title": "Kling 4.0: ویرایش تصویر",
         "description": "با Kling 4.0 Image یک پرتره مرجع را بازطراحی کنید: چهره و کادربندی ثابت می‌ماند و مو، آرایش، لباس یا کل ظاهر با دستور متنی تغییر می‌کند. تا ده تصویر مرجع را از @Image1 به بعد اضافه کنید.",
@@ -24755,6 +24721,47 @@
         "searchRank": 0,
         "username": "ComfyUI",
         "minComfyUIVersion": "0.35.1"
+      },
+      {
+        "name": "3d_direct3d_v3_refine",
+        "title": "3D Direct3D V3 Refine",
+        "description": "با Direct3D V3 و از یک تصویر نمای روبه‌رو از شیء، یک مش سه‌بعدی خام را ریزتر کنید. گردش کار پس‌زمینهٔ تصویر را حذف می‌کند، مرحلهٔ اول را با تصویر و مش شرطی می‌کند و آبشار سه‌مرحله‌ای 512، 1024 و 1536 را برای ساختن مشی با جزئیات بیشتر اجرا می‌کند، سپس مش را بازسازی و ساده‌سازی کرده و به‌صورت GLB خروجی می‌دهد.",
+        "mediaType": "image",
+        "mediaSubtype": "webp",
+        "tags": ["3D","تصویر به سه‌بعدی"],
+        "models": ["Direct3D V3"],
+        "minComfyUIVersion": "0.44.0",
+        "date": "2026-10-15",
+        "openSource": true,
+        "size": 0,
+        "usage": 0,
+        "searchRank": 0,
+        "username": "ComfyUI",
+        "io": {
+          "inputs": [
+            {
+              "nodeId": 1,
+              "nodeType": "LoadImage",
+              "file": "3d_direct3d_v3_refine_input.png",
+              "mediaType": "image"
+            },
+            {
+              "nodeId": 4,
+              "nodeType": "Load3DAdvanced",
+              "file": "3d_direct3d_v3_refine_input.obj",
+              "mediaType": "3d"
+            }
+          ],
+          "outputs": [
+            {
+              "nodeId": 22,
+              "nodeType": "SaveGLB",
+              "file": "3d/3d_direct3d_v3_refine.glb",
+              "mediaType": "3d"
+            }
+          ]
+        },
+        "logos": []
       }
     ]
   },

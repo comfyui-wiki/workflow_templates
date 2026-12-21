@@ -1068,40 +1068,6 @@
         "username": "ComfyUI"
       },
       {
-        "name": "3d_direct3d_v3_refine",
-        "title": "3D Direct3D V3 Refine",
-        "description": "Auto-built draft from the 3d_direct3d_v3_refine template.",
-        "mediaType": "image",
-        "mediaSubtype": "webp",
-        "tags": ["טקסט לתמונה"],
-        "models": ["FLUX 3 Image"],
-        "minComfyUIVersion": "0.44.0",
-        "date": "2026-10-15",
-        "openSource": true,
-        "size": 0,
-        "usage": 0,
-        "searchRank": 0,
-        "username": "ComfyUI",
-        "io": {
-          "inputs": [
-            {
-              "nodeId": 1,
-              "nodeType": "LoadImage",
-              "file": "3d_direct3d_v3_refine_input.png",
-              "mediaType": "image"
-            },
-            {
-              "nodeId": 4,
-              "nodeType": "Load3DAdvanced",
-              "file": "3d_direct3d_v3_refine_input.obj",
-              "mediaType": "3d"
-            }
-          ]
-        },
-        "logos": [],
-        "thumbnail": ["output/3d_direct3d_v3_refine.glb"]
-      },
-      {
         "name": "api_kling4_image_edit",
         "title": "Kling 4.0: עריכת תמונה",
         "description": "עצב מחדש פורטרט ייחוס עם Kling 4.0 Image: שמור על אותו פנים ומסגור ושנה שיער, איפור, לבוש או מראה כולל באמצעות פרומפט. ניתן להוסיף עד עשר תמונות ייחוס שמכונות מ-@Image1 ואילך.",
@@ -24755,6 +24721,47 @@
         "searchRank": 0,
         "username": "ComfyUI",
         "minComfyUIVersion": "0.35.1"
+      },
+      {
+        "name": "3d_direct3d_v3_refine",
+        "title": "3D Direct3D V3 Refine",
+        "description": "מחדדים מש תלת-ממד גס עם Direct3D V3 מתוך תמונה בודדת של מבט חזית של האובייקט. תהליך העבודה מסיר את הרקע מהתמונה, מתנה את השלב הראשון בתמונה ובמש ומריץ את המפל התלת-שלבי (512, 1024, 1536) כדי להפיק מש מפורט יותר, ואז מבצע remesh, מקטין פאות ומייצא GLB.",
+        "mediaType": "image",
+        "mediaSubtype": "webp",
+        "tags": ["תלת-ממד","תמונה ל-3D"],
+        "models": ["Direct3D V3"],
+        "minComfyUIVersion": "0.44.0",
+        "date": "2026-10-15",
+        "openSource": true,
+        "size": 0,
+        "usage": 0,
+        "searchRank": 0,
+        "username": "ComfyUI",
+        "io": {
+          "inputs": [
+            {
+              "nodeId": 1,
+              "nodeType": "LoadImage",
+              "file": "3d_direct3d_v3_refine_input.png",
+              "mediaType": "image"
+            },
+            {
+              "nodeId": 4,
+              "nodeType": "Load3DAdvanced",
+              "file": "3d_direct3d_v3_refine_input.obj",
+              "mediaType": "3d"
+            }
+          ],
+          "outputs": [
+            {
+              "nodeId": 22,
+              "nodeType": "SaveGLB",
+              "file": "3d/3d_direct3d_v3_refine.glb",
+              "mediaType": "3d"
+            }
+          ]
+        },
+        "logos": []
       }
     ]
   },

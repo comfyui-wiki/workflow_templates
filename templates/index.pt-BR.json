@@ -1068,40 +1068,6 @@
         "username": "ComfyUI"
       },
       {
-        "name": "3d_direct3d_v3_refine",
-        "title": "3D Direct3D V3 Refine",
-        "description": "Auto-built draft from the 3d_direct3d_v3_refine template.",
-        "mediaType": "image",
-        "mediaSubtype": "webp",
-        "tags": ["Texto para Imagem"],
-        "models": ["FLUX 3 Image"],
-        "minComfyUIVersion": "0.44.0",
-        "date": "2026-10-15",
-        "openSource": true,
-        "size": 0,
-        "usage": 0,
-        "searchRank": 0,
-        "username": "ComfyUI",
-        "io": {
-          "inputs": [
-            {
-              "nodeId": 1,
-              "nodeType": "LoadImage",
-              "file": "3d_direct3d_v3_refine_input.png",
-              "mediaType": "image"
-            },
-            {
-              "nodeId": 4,
-              "nodeType": "Load3DAdvanced",
-              "file": "3d_direct3d_v3_refine_input.obj",
-              "mediaType": "3d"
-            }
-          ]
-        },
-        "logos": [],
-        "thumbnail": ["output/3d_direct3d_v3_refine.glb"]
-      },
-      {
         "name": "api_kling4_image_edit",
         "title": "Kling 4.0: edição de imagem",
         "description": "Reestilize um retrato de referência com o Kling 4.0 Image: mantenha o rosto e o enquadramento e mude o cabelo, a maquiagem, a roupa ou o look completo pelo prompt. Até dez imagens de referência citadas a partir de @Image1.",
@@ -24755,6 +24721,47 @@
         "searchRank": 0,
         "username": "ComfyUI",
         "minComfyUIVersion": "0.35.1"
+      },
+      {
+        "name": "3d_direct3d_v3_refine",
+        "title": "3D Direct3D V3 Refine",
+        "description": "Refine uma malha 3D grosseira com o Direct3D V3 a partir de uma única imagem de vista frontal do objeto. O fluxo de trabalho remove o fundo da imagem, condiciona o primeiro estágio com a imagem e a malha e executa a cascata de três estágios (512, 1024, 1536) para gerar uma malha mais detalhada; depois remalha, decima e exporta um GLB.",
+        "mediaType": "image",
+        "mediaSubtype": "webp",
+        "tags": ["3D","Imagem para 3D"],
+        "models": ["Direct3D V3"],
+        "minComfyUIVersion": "0.44.0",
+        "date": "2026-10-15",
+        "openSource": true,
+        "size": 0,
+        "usage": 0,
+        "searchRank": 0,
+        "username": "ComfyUI",
+        "io": {
+          "inputs": [
+            {
+              "nodeId": 1,
+              "nodeType": "LoadImage",
+              "file": "3d_direct3d_v3_refine_input.png",
+              "mediaType": "image"
+            },
+            {
+              "nodeId": 4,
+              "nodeType": "Load3DAdvanced",
+              "file": "3d_direct3d_v3_refine_input.obj",
+              "mediaType": "3d"
+            }
+          ],
+          "outputs": [
+            {
+              "nodeId": 22,
+              "nodeType": "SaveGLB",
+              "file": "3d/3d_direct3d_v3_refine.glb",
+              "mediaType": "3d"
+            }
+          ]
+        },
+        "logos": []
       }
     ]
   },

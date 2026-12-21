@@ -1068,40 +1068,6 @@
         "username": "ComfyUI"
       },
       {
-        "name": "3d_direct3d_v3_refine",
-        "title": "3D Direct3D V3 Refine",
-        "description": "Auto-built draft from the 3d_direct3d_v3_refine template.",
-        "mediaType": "image",
-        "mediaSubtype": "webp",
-        "tags": ["Texte vers Image"],
-        "models": ["FLUX 3 Image"],
-        "minComfyUIVersion": "0.44.0",
-        "date": "2026-10-15",
-        "openSource": true,
-        "size": 0,
-        "usage": 0,
-        "searchRank": 0,
-        "username": "ComfyUI",
-        "io": {
-          "inputs": [
-            {
-              "nodeId": 1,
-              "nodeType": "LoadImage",
-              "file": "3d_direct3d_v3_refine_input.png",
-              "mediaType": "image"
-            },
-            {
-              "nodeId": 4,
-              "nodeType": "Load3DAdvanced",
-              "file": "3d_direct3d_v3_refine_input.obj",
-              "mediaType": "3d"
-            }
-          ]
-        },
-        "logos": [],
-        "thumbnail": ["output/3d_direct3d_v3_refine.glb"]
-      },
-      {
         "name": "api_kling4_image_edit",
         "title": "Kling 4.0: édition d'image",
         "description": "Restylez un portrait de référence avec Kling 4.0 Image : gardez le même visage et le même cadrage, puis changez les cheveux, le maquillage, la tenue ou le look complet via un prompt. Jusqu'à dix images de référence citées à partir de @Image1.",
@@ -24755,6 +24721,47 @@
         "searchRank": 0,
         "username": "ComfyUI",
         "minComfyUIVersion": "0.35.1"
+      },
+      {
+        "name": "3d_direct3d_v3_refine",
+        "title": "3D Direct3D V3 Refine",
+        "description": "Affinez un maillage 3D grossier avec Direct3D V3 à partir d'une seule image de vue de face de l'objet. Le workflow supprime l'arrière-plan de l'image, conditionne la première étape avec l'image et le maillage, puis déroule la cascade en trois étapes (512, 1024, 1536) pour obtenir un maillage plus détaillé ; il remaille ensuite, décime et exporte un GLB.",
+        "mediaType": "image",
+        "mediaSubtype": "webp",
+        "tags": ["3D","Image en 3D"],
+        "models": ["Direct3D V3"],
+        "minComfyUIVersion": "0.44.0",
+        "date": "2026-10-15",
+        "openSource": true,
+        "size": 0,
+        "usage": 0,
+        "searchRank": 0,
+        "username": "ComfyUI",
+        "io": {
+          "inputs": [
+            {
+              "nodeId": 1,
+              "nodeType": "LoadImage",
+              "file": "3d_direct3d_v3_refine_input.png",
+              "mediaType": "image"
+            },
+            {
+              "nodeId": 4,
+              "nodeType": "Load3DAdvanced",
+              "file": "3d_direct3d_v3_refine_input.obj",
+              "mediaType": "3d"
+            }
+          ],
+          "outputs": [
+            {
+              "nodeId": 22,
+              "nodeType": "SaveGLB",
+              "file": "3d/3d_direct3d_v3_refine.glb",
+              "mediaType": "3d"
+            }
+          ]
+        },
+        "logos": []
       }
     ]
   },

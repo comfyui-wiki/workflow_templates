@@ -1068,40 +1068,6 @@
         "username": "ComfyUI"
       },
       {
-        "name": "3d_direct3d_v3_refine",
-        "title": "3D Direct3D V3 Refine",
-        "description": "Auto-built draft from the 3d_direct3d_v3_refine template.",
-        "mediaType": "image",
-        "mediaSubtype": "webp",
-        "tags": ["文生图"],
-        "models": ["FLUX 3 Image"],
-        "minComfyUIVersion": "0.44.0",
-        "date": "2026-10-15",
-        "openSource": true,
-        "size": 0,
-        "usage": 0,
-        "searchRank": 0,
-        "username": "ComfyUI",
-        "io": {
-          "inputs": [
-            {
-              "nodeId": 1,
-              "nodeType": "LoadImage",
-              "file": "3d_direct3d_v3_refine_input.png",
-              "mediaType": "image"
-            },
-            {
-              "nodeId": 4,
-              "nodeType": "Load3DAdvanced",
-              "file": "3d_direct3d_v3_refine_input.obj",
-              "mediaType": "3d"
-            }
-          ]
-        },
-        "logos": [],
-        "thumbnail": ["output/3d_direct3d_v3_refine.glb"]
-      },
-      {
         "name": "api_kling4_image_edit",
         "title": "Kling 4.0: 图像编辑",
         "description": "用 Kling 4.0 Image 改写一张参考人像：保留同一张脸与构图，再用提示词更换发型、妆容、服装或整体造型；最多可加十张参考图并以 @Image1 起依次引用。",
@@ -24755,6 +24721,47 @@
         "searchRank": 0,
         "username": "ComfyUI",
         "minComfyUIVersion": "0.35.1"
+      },
+      {
+        "name": "3d_direct3d_v3_refine",
+        "title": "3D Direct3D V3 Refine",
+        "description": "用 Direct3D V3 根据物体的一张正视图精修粗糙的 3D 网格。工作流先去除图片背景，以图片和网格作为第一阶段的输入，依次跑完 512、1024、1536 三阶段级联得到更精细的网格，随后重新网格化、减面并导出 GLB。",
+        "mediaType": "image",
+        "mediaSubtype": "webp",
+        "tags": ["3D","图生3D模型"],
+        "models": ["Direct3D V3"],
+        "minComfyUIVersion": "0.44.0",
+        "date": "2026-10-15",
+        "openSource": true,
+        "size": 0,
+        "usage": 0,
+        "searchRank": 0,
+        "username": "ComfyUI",
+        "io": {
+          "inputs": [
+            {
+              "nodeId": 1,
+              "nodeType": "LoadImage",
+              "file": "3d_direct3d_v3_refine_input.png",
+              "mediaType": "image"
+            },
+            {
+              "nodeId": 4,
+              "nodeType": "Load3DAdvanced",
+              "file": "3d_direct3d_v3_refine_input.obj",
+              "mediaType": "3d"
+            }
+          ],
+          "outputs": [
+            {
+              "nodeId": 22,
+              "nodeType": "SaveGLB",
+              "file": "3d/3d_direct3d_v3_refine.glb",
+              "mediaType": "3d"
+            }
+          ]
+        },
+        "logos": []
       }
     ]
   },
