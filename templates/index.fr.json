@@ -2526,7 +2526,7 @@
       },
       {
         "name": "image_flux2_klein_image_edit_4b_base",
-        "title": "FLUX.2 [Klein] 4B：Édition d’Image",
+        "title": "FLUX.2 [Klein] 4B: Édition d’image",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "description": "Un modèle de base plus petit avec un rapport qualité/taille exceptionnel. Idéal pour le déploiement local, le réglage fin sur du matériel limité et des flux de travail efficaces de génération et d'édition.",
@@ -6183,7 +6183,7 @@
       },
       {
         "name": "api_kling_omni_image",
-        "title": "Kling O1：Image",
+        "title": "Kling O1: Image",
         "description": "Générez des images de haute qualité à partir d'invites texte en utilisant Kling O1, avec prise en charge de jusqu'à 10 images de référence pour guider le style et le contenu. Comprend des ratios d'aspect flexibles et des options de résolution 1K/2K.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -11392,7 +11392,7 @@
       {
         "name": "api_creatify_boreal_h3_image_to_video",
         "title": "Creatify Boreal-H3: Image vers Vidéo",
-        "description": "Partez d’une photo de deux amies en décapotable et passez à un plan large de la route côtière.",
+        "description": "Partez d’une photo de deux amies en décapotable et passez à un plan large de la Riviera.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Image vers Vidéo"],
@@ -23309,7 +23309,7 @@
       {
         "name": "3d_direct3d_v3_refine",
         "title": "Direct3D-V3 : Affinage du maillage",
-        "description": "Affinez le maillage d’un hibou à partir de vues de face et de dessus. Sculptez les yeux et les plumes, puis exportez un GLB sans textures.",
+        "description": "Affinez le maillage grossier d’un hibou à partir de vues de face et de dessus. Direct3D-V3 ajoute des yeux sculptés et des plumes superposées, puis exporte un GLB sans textures.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",

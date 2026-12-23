@@ -6183,7 +6183,7 @@
       },
       {
         "name": "api_kling_omni_image",
-        "title": "Kling : O1 圖像",
+        "title": "Kling O1：圖像",
         "description": "使用 Kling O1 根據文字提示產生高品質圖像，最多支援 10 張參考圖指導風格與內容，提供靈活的寬高比與 1K/2K 解析度。",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -10490,7 +10490,7 @@
       {
         "name": "video_wan_idv2v",
         "title": "Wan 2.1 ID-V2V：影片風格重繪",
-        "description": "用重繪的首幀將晴天海岸換成霓虹雨夜，保留原片中騎士脫下安全帽的動作。",
+        "description": "用重繪的首幀將晴天海岸換成霓虹雨夜，由原片引導騎手的動作。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["風格轉換","影片轉影片","Int8"],
@@ -10630,7 +10630,7 @@
       {
         "name": "api_meta_muse_video_2_i2v",
         "title": "Muse Video 2.0：圖生影片",
-        "description": "從街道仰望沉入海中的城市，看巨鯨和鯊魚在燈火通明的摩天大樓之間游過。",
+        "description": "讓被海水淹沒的城市動起來：巨鯨和鯊魚在燈火通明的摩天大樓之間游過。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","圖像轉影片"],
@@ -11392,7 +11392,7 @@
       {
         "name": "api_creatify_boreal_h3_image_to_video",
         "title": "Creatify Boreal-H3：圖像轉影片",
-        "description": "用一張照片拍出兩位好友的海岸之旅，從敞篷車裡的笑臉切到海岸公路遠景。",
+        "description": "從兩位好友坐在敞篷車裡的照片開始，切換到里維埃拉海岸的遼闊全景。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","圖像轉影片"],
@@ -11512,7 +11512,7 @@
       {
         "name": "api_meta_muse_video_2_t2v",
         "title": "Muse Video 2.0：文生影片",
-        "description": "生成紅色水上飛機從高山湖面起飛的畫面，搭配引擎與水花聲。",
+        "description": "生成紅色水上飛機從高山湖面起飛的畫面，搭配引擎與水聲。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","文字轉影片"],
@@ -11841,7 +11841,7 @@
       {
         "name": "api_creatify_boreal_h3_text_to_video",
         "title": "Creatify Boreal-H3：文字轉影片",
-        "description": "兩位演員在後台相視，牽手穿過紅幕，走上座無虛席的歌劇院舞台。",
+        "description": "兩位演員在後台靜靜相視，隨後穿過紅幕，走上座無虛席的歌劇院舞台。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","文字轉影片"],
@@ -12050,7 +12050,7 @@
       {
         "name": "api_meta_muse_video_2_edit",
         "title": "Muse Video 2.0：影片編輯",
-        "description": "把藍色巷弄裡的橘貓換成白虎，保留步態與運鏡。",
+        "description": "把橘貓換成白虎，保留步態與運鏡。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",
@@ -19438,7 +19438,7 @@
       {
         "name": "api_meta_muse_video_2_extend",
         "title": "Muse Video 2.0：影片擴展",
-        "description": "將 5 秒的芍藥縮時影片延長 5 秒，呈現花苞綻放的過程。",
+        "description": "將 5 秒的芍藥縮時影片延長 5 秒，呈現花朵盛開的模樣。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","影片擴展"],
@@ -19598,7 +19598,7 @@
       {
         "name": "api_viggle_video_remix_transparent",
         "title": "Viggle：動作遷移（透明背景）",
-        "description": "讓賽車手跟著原片中的人物舉拳慶祝，匯出透明背景的 WebM，方便後製合成。",
+        "description": "讓賽車手跟著原片中的人物做出勝利姿勢，匯出透明背景的 WebM，方便後製合成。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","動作遷移","影片編輯"],
@@ -23309,7 +23309,7 @@
       {
         "name": "3d_direct3d_v3_refine",
         "title": "Direct3D-V3：網格細化",
-        "description": "用正面和俯視參考圖細化貓頭鷹粗模，雕出眼圈和層疊羽片，匯出不含貼圖的 GLB。",
+        "description": "用正面與俯視圖細化貓頭鷹粗模：Direct3D-V3 會加上立體雕琢的眼部與層疊羽片，再匯出不含貼圖的 GLB。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",

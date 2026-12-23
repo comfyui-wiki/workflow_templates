@@ -2526,7 +2526,7 @@
       },
       {
         "name": "image_flux2_klein_image_edit_4b_base",
-        "title": "FLUX.2 [Klein] 4B：Edición Imagen",
+        "title": "FLUX.2 [Klein] 4B: Edición de Imagen",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "description": "Un modelo base más pequeño con una excepcional Relación calidad-tamaño. Ideal para implementación local, ajuste fino en hardware limitado y flujos de trabajo eficientes de generación y edición.",
@@ -6183,7 +6183,7 @@
       },
       {
         "name": "api_kling_omni_image",
-        "title": "Kling O1：Imagen",
+        "title": "Kling O1: Imagen",
         "description": "Genera imágenes de alta calidad a partir de indicaciones de texto usando Kling O1, con soporte para hasta 10 imágenes de referencia para guiar el estilo y el contenido. Incluye relaciones de aspecto flexibles y opciones de resolución 1K/2K.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -23309,7 +23309,7 @@
       {
         "name": "3d_direct3d_v3_refine",
         "title": "Direct3D-V3: Refinamiento de malla",
-        "description": "Usa las vistas frontal y superior para modelar los ojos y las plumas de un búho a partir de una malla básica. Exporta un GLB sin texturas.",
+        "description": "Refina una malla básica de búho con vistas frontal y superior. Direct3D-V3 añade ojos esculpidos y capas de plumas, y luego exporta un GLB sin texturas.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",

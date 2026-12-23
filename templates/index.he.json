@@ -11392,7 +11392,7 @@
       {
         "name": "api_creatify_boreal_h3_image_to_video",
         "title": "Creatify Boreal-H3: תמונה לווידאו",
-        "description": "התחילו מתמונה של שתי חברות במכונית פתוחה ועברו לשוט רחב של כביש החוף.",
+        "description": "התחילו מתמונה של שתי חברות במכונית פתוחה ועברו למבט רחב על הריבירה.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","תמונה לווידאו"],
@@ -23309,7 +23309,7 @@
       {
         "name": "3d_direct3d_v3_refine",
         "title": "Direct3D-V3: עידון רשת",
-        "description": "הוסיפו פרטים לעיניים ולשכבות הנוצות של ינשוף על סמך מבט קדמי ומבט מלמעלה. ייצאו את הרשת כקובץ GLB ללא טקסטורות.",
+        "description": "שפרו רשת בסיסית של ינשוף באמצעות מבט קדמי ומבט מלמעלה. Direct3D-V3 מוסיף עיניים מפוסלות ושכבות נוצות ואז מייצא קובץ GLB ללא טקסטורות.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",

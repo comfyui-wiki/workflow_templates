@@ -10490,7 +10490,7 @@
       {
         "name": "video_wan_idv2v",
         "title": "Wan 2.1 ID-V2V: 동영상 스타일 변환",
-        "description": "편집한 첫 프레임으로 햇살 가득한 해안을 네온이 빛나는 비 내리는 밤으로 바꾸고 원본 속 라이더가 헬멧을 벗는 동작을 살립니다.",
+        "description": "편집한 첫 프레임으로 햇살 가득한 해안을 네온이 빛나는 비 내리는 밤으로 바꾸고, 원본 영상이 라이더의 동작을 이끕니다.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["스타일 전환","비디오에서 비디오로","Int8"],
@@ -11392,7 +11392,7 @@
       {
         "name": "api_creatify_boreal_h3_image_to_video",
         "title": "Creatify Boreal-H3: 이미지에서 비디오로",
-        "description": "사진 한 장으로 오픈카를 탄 두 친구의 미소에서 해안 도로 전경으로 이어지는 영상을 만듭니다.",
+        "description": "오픈카에 탄 두 친구의 사진으로 시작해 리비에라 해안의 탁 트인 전경으로 전환합니다.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","이미지에서 비디오로"],
@@ -11841,7 +11841,7 @@
       {
         "name": "api_creatify_boreal_h3_text_to_video",
         "title": "Creatify Boreal-H3: 텍스트에서 비디오로",
-        "description": "무대 뒤에서 눈을 맞춘 두 배우가 손을 잡고 붉은 막을 지나 만원 관객 앞에 섭니다.",
+        "description": "무대 뒤에서 조용히 눈을 맞춘 두 배우가 붉은 막을 지나 만원 관객 앞에 섭니다.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","텍스트에서 비디오로"],
@@ -23309,7 +23309,7 @@
       {
         "name": "3d_direct3d_v3_refine",
         "title": "Direct3D-V3: 메시 세부화",
-        "description": "정면과 위에서 본 이미지를 참고해 올빼미 메시의 눈 주변과 겹친 깃털을 조각하고 텍스처 없는 GLB로 내보냅니다.",
+        "description": "정면과 위에서 본 이미지를 참고해 올빼미의 거친 메시를 다듬습니다. Direct3D-V3가 조각된 눈과 겹친 깃털을 더한 뒤 텍스처 없는 GLB로 내보냅니다.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",

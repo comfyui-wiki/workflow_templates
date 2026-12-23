@@ -11392,7 +11392,7 @@
       {
         "name": "api_creatify_boreal_h3_image_to_video",
         "title": "Creatify Boreal-H3: تصویر به ویدیو",
-        "description": "از یک عکس دو دوست در خودروی روباز به نمای باز جادهٔ ساحلی برسید.",
+        "description": "از عکس دو دوست در خودروی روباز شروع کنید و به نمایی گسترده از ریویرا برسید.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","تصویر به ویدیو"],
@@ -23309,7 +23309,7 @@
       {
         "name": "3d_direct3d_v3_refine",
         "title": "Direct3D-V3: بهبود مش",
-        "description": "با نماهای روبه‌رو و بالا، جزئیات چشم‌ها و لایه‌های پر را به مش اولیه جغد اضافه کنید و خروجی GLB بدون بافت بگیرید.",
+        "description": "با نماهای روبه‌رو و بالا مش اولیه جغد را بهبود دهید. Direct3D-V3 چشم‌های مجسمه‌ای و لایه‌های پر را اضافه می‌کند و سپس خروجی GLB بدون بافت می‌دهد.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",

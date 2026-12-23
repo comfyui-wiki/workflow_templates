@@ -11392,7 +11392,7 @@
       {
         "name": "api_creatify_boreal_h3_image_to_video",
         "title": "Creatify Boreal-H3: Da immagine a video",
-        "description": "Parti da una foto di due amiche in decappottabile e passa a un campo lungo sulla strada costiera.",
+        "description": "Parti da una foto di due amiche in decappottabile e passa a una vista ampia della Riviera.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Da immagine a video"],
@@ -23309,7 +23309,7 @@
       {
         "name": "3d_direct3d_v3_refine",
         "title": "Direct3D-V3: Rifinitura della mesh",
-        "description": "Usa le viste frontale e dall’alto per scolpire gli occhi e le piume sovrapposte di un gufo. Esporta la mesh in GLB senza texture.",
+        "description": "Rifinisci la mesh grezza di un gufo con viste frontale e dall’alto. Direct3D-V3 aggiunge occhi scolpiti e piume sovrapposte, poi esporta un GLB senza texture.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",
