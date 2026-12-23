@@ -1339,15 +1339,6 @@
                   "name": "overlap"
                 },
                 "link": 10
-              },
-              {
-                "localized_name": "blend_mode",
-                "name": "blend_mode",
-                "type": "COMBO",
-                "widget": {
-                  "name": "blend_mode"
-                },
-                "link": null
               }
             ],
             "outputs": [
@@ -1363,14 +1354,12 @@
             "widgets_values": [
               1024,
               1024,
-              256,
-              "hann"
+              256
             ],
             "widgets_values_named": {
               "final_width": 1024,
               "final_height": 1024,
-              "overlap": 256,
-              "blend_mode": "hann"
+              "overlap": 256
             }
           },
           {
