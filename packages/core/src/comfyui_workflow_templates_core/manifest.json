@@ -5422,24 +5422,6 @@
       }
     },
     {
-      "id": "api_topaz_starlight_precise25",
-      "bundle": "media-other",
-      "version": "0.0.0",
-      "assets": [
-        {
-          "filename": "api_topaz_starlight_precise25.json",
-          "sha256": "fc5d73a3270ea151920876fae44c643432abb55a002e422e44c543750df78eeb"
-        },
-        {
-          "filename": "api_topaz_starlight_precise25-1.webp",
-          "sha256": "bc8f3b71adbede4ee3b9a7f7707204e690b424447a3cd280a54d7fcdc5ace082"
-        }
-      ],
-      "cdn": {
-        "path": "media-other/api_topaz_starlight_precise25/"
-      }
-    },
-    {
       "id": "api_tripo3_1_image_to_model",
       "bundle": "media-other",
       "version": "0.0.0",
@@ -5730,7 +5712,7 @@
       "assets": [
         {
           "filename": "index.json",
-          "sha256": "58afca37041b33f5528a49b53148cf7281b15661374da76d84837a2a8a6ce8a9"
+          "sha256": "a8854d7d46319b5914a26f2f8dec0901d606d7cee64f4f9a65d6645286562efa"
         }
       ],
       "cdn": {
@@ -5744,7 +5726,7 @@
       "assets": [
         {
           "filename": "index.ar.json",
-          "sha256": "299a81250a9a6a8f04ce37d5a783332fe9a27eaba9f32958d74e736e06c71338"
+          "sha256": "0f7b1f0504e5f2ffb79d5a11b737c24253c6215d2da2eeb2061571ab06776a8a"
         }
       ],
       "cdn": {
@@ -5758,7 +5740,7 @@
       "assets": [
         {
           "filename": "index.de.json",
-          "sha256": "30189431bca7d9499f32ad8b0577e71e2e4c66f000549442aff69af5b59febc0"
+          "sha256": "c11436dad510ca1e994d74688cd2ee18a8f811b89b586f7a6cef5c1a4503df9b"
         }
       ],
       "cdn": {
@@ -5772,7 +5754,7 @@
       "assets": [
         {
           "filename": "index.es.json",
-          "sha256": "99801b75c00e692f70aecd54d60ac77da6106b52a18cfa96074aebfa9d4e9c41"
+          "sha256": "3128834ba50eb321a7498fb2bfe24968a209b03fa71258d6940b8a11da602020"
         }
       ],
       "cdn": {
@@ -5786,7 +5768,7 @@
       "assets": [
         {
           "filename": "index.fa.json",
-          "sha256": "33a941885815905e7520ecf79db710b1643b393aea9ddae5aa7cf073f99e3815"
+          "sha256": "1e04f4a6c72ea9937e0d15bcbe93432786f1e2742898b233bbb86146e8f2eeeb"
         }
       ],
       "cdn": {
@@ -5800,7 +5782,7 @@
       "assets": [
         {
           "filename": "index.fr.json",
-          "sha256": "20c20a3a127f5dfce14375cd61e6489b7c83b780738a17ebef2ea8db76a2876e"
+          "sha256": "0f47a41cb35d81e4443d165d7183525fc443707d1b43e56678f4dca909c776b3"
         }
       ],
       "cdn": {
@@ -5814,7 +5796,7 @@
       "assets": [
         {
           "filename": "index.he.json",
-          "sha256": "d13db1181d4d08a3f072ed00191c01e6c4a12538cc448ab9194402c6a4139604"
+          "sha256": "4c747ab2fd8622cba85651a0d7ab619eb42620741083a4a00cc2080f6fec8cb2"
         }
       ],
       "cdn": {
@@ -5828,7 +5810,7 @@
       "assets": [
         {
           "filename": "index.it.json",
-          "sha256": "7d3a97fbdcd84a6e5951d01dcc7099bba183f3510337c58b1c69a49260ed2720"
+          "sha256": "72af980ec64a9a7393765d611488451afde49959f8c579236066ed627da9c967"
         }
       ],
       "cdn": {
@@ -5842,7 +5824,7 @@
       "assets": [
         {
           "filename": "index.ja.json",
-          "sha256": "c2ebc72730fc3a971f989c129fa8e55160f9e647e4b6195fa08e69ca3b778a87"
+          "sha256": "8e8938b7c415443884c6c435c9e9ca5339b66a88906a3ecc9546c7058c4d3f30"
         }
       ],
       "cdn": {
@@ -5856,7 +5838,7 @@
       "assets": [
         {
           "filename": "index.ko.json",
-          "sha256": "66ca2e2ed28029c7daf6ab830b5b2c278ff483221dfd4f8f214692e3145df374"
+          "sha256": "0b193ad1fa2a4788c1021707d5a6f0afb58ab83821afa4d5b1ef7e3aefdf2d5b"
         }
       ],
       "cdn": {
@@ -5870,7 +5852,7 @@
       "assets": [
         {
           "filename": "index.mcp.json",
-          "sha256": "7d246181d0cbe8439395f64d684400408bbcc0a1c7b96d77979f01c14ba4f148"
+          "sha256": "6af02bd725bad5aa65450a9c3f8b9d2e37358394974d70f21e25fa8beba070a9"
         }
       ],
       "cdn": {
@@ -5884,7 +5866,7 @@
       "assets": [
         {
           "filename": "index.pt-BR.json",
-          "sha256": "5ceba08feffba1da07c56ce7639634760d8b15d0e040db8e8f7ffd18b736641d"
+          "sha256": "e7f94507dc7d3e5eb5867ef842b79be6980a27c1282b2530b871fa42edfe628b"
         }
       ],
       "cdn": {
@@ -5898,7 +5880,7 @@
       "assets": [
         {
           "filename": "index.ru.json",
-          "sha256": "611e2f2ec496c59dedb2047c84e879da5f61ed3c8e5301141fc26988bc8d7f11"
+          "sha256": "38c3c3c88afef13a0fced0a211320ff13658ef07bd630d50c4424eec8bdf72c0"
         }
       ],
       "cdn": {
@@ -5926,7 +5908,7 @@
       "assets": [
         {
           "filename": "index.tr.json",
-          "sha256": "0f5ef5ec4fb4e0bbcbf099f62809432a8f3c1a74d2019bf5276e9bec14674394"
+          "sha256": "fd623c09142d3806cf5bbb5c7e456910250cdca8a2d31449ad4546b515021417"
         }
       ],
       "cdn": {
@@ -5940,7 +5922,7 @@
       "assets": [
         {
           "filename": "index.zh.json",
-          "sha256": "4f66123a10699011e66572cec0438e24eff1aceffe4a8ea557c17766ee310946"
+          "sha256": "e1bfeed1ac6f179b2d03187b3b1432d342c53f2ea5f0d6851ba1ba81b6463463"
         }
       ],
       "cdn": {
@@ -5954,7 +5936,7 @@
       "assets": [
         {
           "filename": "index.zh-TW.json",
-          "sha256": "2e5d2d5a56b1d4154e90473d2600cf1393c9a11ffa55635c3da7056264e372ba"
+          "sha256": "9ab2badfcfc153b390a2c307963e11a6098b82d30c0746ec103fb398e9e5208e"
         }
       ],
       "cdn": {
@@ -15884,6 +15866,24 @@
       ],
       "cdn": {
         "path": "media-assets-04/api_topaz_starlight27/"
+      }
+    },
+    {
+      "id": "api_topaz_starlight27_action",
+      "bundle": "media-assets-04",
+      "version": "0.0.0",
+      "assets": [
+        {
+          "filename": "api_topaz_starlight27_action.json",
+          "sha256": "fc5d73a3270ea151920876fae44c643432abb55a002e422e44c543750df78eeb"
+        },
+        {
+          "filename": "api_topaz_starlight27_action-1.webp",
+          "sha256": "bc8f3b71adbede4ee3b9a7f7707204e690b424447a3cd280a54d7fcdc5ace082"
+        }
+      ],
+      "cdn": {
+        "path": "media-assets-04/api_topaz_starlight27_action/"
       }
     },
     {
