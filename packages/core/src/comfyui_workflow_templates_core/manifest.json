@@ -5730,7 +5730,7 @@
       "assets": [
         {
           "filename": "index.json",
-          "sha256": "ba4ee20914a1c72ca69f4c5192de3b143c7f0beb1617d91d00a4648d7959beba"
+          "sha256": "58afca37041b33f5528a49b53148cf7281b15661374da76d84837a2a8a6ce8a9"
         }
       ],
       "cdn": {
@@ -5744,7 +5744,7 @@
       "assets": [
         {
           "filename": "index.ar.json",
-          "sha256": "09715e581349e665e59721c6c26aebe09c4a51034b9fcd26e2d5a3bccb1f2b48"
+          "sha256": "a24f6751d343e0f01fd360ad68f833a188cd26dae6bfa0f7ec5422c178c9ad6a"
         }
       ],
       "cdn": {
@@ -5758,7 +5758,7 @@
       "assets": [
         {
           "filename": "index.de.json",
-          "sha256": "980a22d02a8b962c0435e7ca27a1c1face706e2b94ea6c7bb115cc68e9aaa1f5"
+          "sha256": "30189431bca7d9499f32ad8b0577e71e2e4c66f000549442aff69af5b59febc0"
         }
       ],
       "cdn": {
@@ -5772,7 +5772,7 @@
       "assets": [
         {
           "filename": "index.es.json",
-          "sha256": "c8a36dd073fef02dae5f32f31d6f6affd14b086197b081664fcc7de12d3ec080"
+          "sha256": "b74a34afcad1d0b4e0d31329f3e74e7387b8942f41425c59ff172235011a98b4"
         }
       ],
       "cdn": {
@@ -5786,7 +5786,7 @@
       "assets": [
         {
           "filename": "index.fa.json",
-          "sha256": "782eea13a6559f9b0f8e0df21535d8bfab4b6a2bf2a7f39d2d811dc6b9f1b75c"
+          "sha256": "3e3dcee9607d59b00458aad11fb7193ac2906f30f972e9d8a8f30954138f1e84"
         }
       ],
       "cdn": {
@@ -5800,7 +5800,7 @@
       "assets": [
         {
           "filename": "index.fr.json",
-          "sha256": "0bf8e6cff956626e8ce3ed07bc37b2de7cbc37acc375b34599f6c522d69ff80c"
+          "sha256": "ad17a2a59221474c40e1cef0e5944dde631373e668715f77970e21d4ca59448d"
         }
       ],
       "cdn": {
@@ -5814,7 +5814,7 @@
       "assets": [
         {
           "filename": "index.he.json",
-          "sha256": "1e1bf3f1a102f0e26bba39b3f072bfcc2356f7580b4e35878a44e3fa5bfd30b6"
+          "sha256": "8ef6061c105eaaa6087c2cf834249d3c92138a41689e514a9e67b5fbe6b8f280"
         }
       ],
       "cdn": {
@@ -5828,7 +5828,7 @@
       "assets": [
         {
           "filename": "index.it.json",
-          "sha256": "ef63849097925697c328e303053e4359c0516935d6ce50291b93289bb05236ec"
+          "sha256": "77111aaa08a566124d5535b424ca874498dec72f01dfddd3d22ab4abd38e2e29"
         }
       ],
       "cdn": {
@@ -5842,7 +5842,7 @@
       "assets": [
         {
           "filename": "index.ja.json",
-          "sha256": "275adc4a6855ec8c9091e9fbbc1fb3057989fae36d6a51698eb9f973b95a5d00"
+          "sha256": "f3d71ca0d3cbcbb375cf2a98f5159dfac574d47913427a3bebfa2ea9a6fe29f8"
         }
       ],
       "cdn": {
@@ -5856,7 +5856,7 @@
       "assets": [
         {
           "filename": "index.ko.json",
-          "sha256": "9aead4f81839002735ce367d54409630d5543c00de1182927d69d3a2ef7c918b"
+          "sha256": "7581728fa81206a34355b5ed7bb3687e0732abebcbec53f00969345c9bf509d4"
         }
       ],
       "cdn": {
@@ -5870,7 +5870,7 @@
       "assets": [
         {
           "filename": "index.mcp.json",
-          "sha256": "bf060b3a05a4cf2a73a35ab8fd36e801fc02d9bf967177a6685de3807bceeda9"
+          "sha256": "7d246181d0cbe8439395f64d684400408bbcc0a1c7b96d77979f01c14ba4f148"
         }
       ],
       "cdn": {
@@ -5884,7 +5884,7 @@
       "assets": [
         {
           "filename": "index.pt-BR.json",
-          "sha256": "19beb99f32e7240bcd4b6e40fa65f249463c1b4bebdac1dc54daa53baf150527"
+          "sha256": "6300c2df680ca84194a1272767780351a38a95b0c80447d7c8b0f208b238156a"
         }
       ],
       "cdn": {
@@ -5898,7 +5898,7 @@
       "assets": [
         {
           "filename": "index.ru.json",
-          "sha256": "bfa1712c7d95832465885167e935c9f03a3bd3c6ddb0546cc62fe9bd06b04168"
+          "sha256": "91de3490b7aabcb15995275c73d1023c59b71275aaa6606c689d6ba55d8d8042"
         }
       ],
       "cdn": {
@@ -5926,7 +5926,7 @@
       "assets": [
         {
           "filename": "index.tr.json",
-          "sha256": "db0f662369917fa376db39f1f80d00d627cac4f7bfc27edf3263fa86bc5aed23"
+          "sha256": "209f33fa2f7a63db4ff42cac5e33468c400b32c1efcf7bb0cc3668a97a565965"
         }
       ],
       "cdn": {
@@ -5940,7 +5940,7 @@
       "assets": [
         {
           "filename": "index.zh.json",
-          "sha256": "6a71f67c798b083e1a8f6f96434e6245666ad6c7ec834004562af8fbf0229b1e"
+          "sha256": "5cb4c24dc1d13b3dd1b4e543a707a2eb3fe7ff09d382a9786468177e49bacc5b"
         }
       ],
       "cdn": {
@@ -5954,7 +5954,7 @@
       "assets": [
         {
           "filename": "index.zh-TW.json",
-          "sha256": "c29d529d3132701667fe63f2324386f912724d4bd8092803103c9d3cc7fa78d2"
+          "sha256": "6fa8b24cc86b427f236809f1be37e905c0f774bef55d0aaf5d32b41ab7a91a6b"
         }
       ],
       "cdn": {
@@ -15671,6 +15671,42 @@
       }
     },
     {
+      "id": "api_pruna_p_video_2_pro_lipsync",
+      "bundle": "media-assets-04",
+      "version": "0.0.0",
+      "assets": [
+        {
+          "filename": "api_pruna_p_video_2_pro_lipsync.json",
+          "sha256": "3e6f4b04b6518fcaef1541bbf069c62ce42b3ea9b246a1be383a56b8914a357f"
+        },
+        {
+          "filename": "api_pruna_p_video_2_pro_lipsync-1.webp",
+          "sha256": "5ed613ee334710d861077f07fd8b717cf3ac44a7dad9113844f5ce3072cfe9f5"
+        }
+      ],
+      "cdn": {
+        "path": "media-assets-04/api_pruna_p_video_2_pro_lipsync/"
+      }
+    },
+    {
+      "id": "api_pruna_p_video_2_pro_replace",
+      "bundle": "media-assets-04",
+      "version": "0.0.0",
+      "assets": [
+        {
+          "filename": "api_pruna_p_video_2_pro_replace.json",
+          "sha256": "49a00b91df2227e04def22efbabb000e032feacf1bba843bcf11fa0ce0a73d07"
+        },
+        {
+          "filename": "api_pruna_p_video_2_pro_replace-1.webp",
+          "sha256": "69fc73f921c0827c299dd4dbbe77788b2a01bdeaafb414bfc69bea07be5d4351"
+        }
+      ],
+      "cdn": {
+        "path": "media-assets-04/api_pruna_p_video_2_pro_replace/"
+      }
+    },
+    {
       "id": "api_rodin3d_polygen",
       "bundle": "media-assets-04",
       "version": "0.0.0",
@@ -16109,7 +16145,7 @@
       "assets": [
         {
           "filename": "utility_kandinsky_imagesr_2_0_upscale_image.json",
-          "sha256": "2f52d828edacf3fa42dd24b3f18897dfc5b92288acfc1dec8b9d7d77f8435f00"
+          "sha256": "ece492157861e3c9ddfa129e298dae5ed35b2a462f99416d0ad863f30aa486e2"
         },
         {
           "filename": "utility_kandinsky_imagesr_2_0_upscale_image-1.webp",
