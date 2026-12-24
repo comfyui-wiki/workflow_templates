@@ -2526,7 +2526,7 @@
       },
       {
         "name": "image_flux2_klein_image_edit_4b_base",
-        "title": "FLUX.2 [Klein] 4B：Görsel Düzenleme",
+        "title": "FLUX.2 [Klein] 4B: Görsel Düzenleme",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "description": "Olağanüstü kalite-boyut Oranına sahip daha küçük bir temel model. Yerel dağıtım, sınırlı donanımda ince ayar ve verimli oluşturma ve düzenleme iş akışları için idealdir.",
@@ -6183,7 +6183,7 @@
       },
       {
         "name": "api_kling_omni_image",
-        "title": "Kling O1：Görüntü",
+        "title": "Kling O1: Görüntü",
         "description": "Kling O1 kullanarak metin istemlerinden yüksek kaliteli görüntüler oluşturun. Stil ve içeriği yönlendirmek için en fazla 10 referans görüntü desteği. Esnek en-boy oranları ve 1K/2K çözünürlük seçenekleri sunar.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -11392,7 +11392,7 @@
       {
         "name": "api_creatify_boreal_h3_image_to_video",
         "title": "Creatify Boreal-H3: Görüntüden Videoya",
-        "description": "Üstü açık otomobildeki iki arkadaşın fotoğrafından sahil yolunun geniş planına geçin.",
+        "description": "Üstü açık otomobildeki iki arkadaşın fotoğrafıyla başlayıp Riviera manzarasına geniş açıyla geçin.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Görüntüden Videoya"],
@@ -23309,7 +23309,7 @@
       {
         "name": "3d_direct3d_v3_refine",
         "title": "Direct3D-V3: Ağ iyileştirme",
-        "description": "Ön ve üst görünümlerle baykuşun kaba ağına göz ve tüy ayrıntıları ekleyin. Modeli dokusuz GLB olarak dışa aktarın.",
+        "description": "Ön ve üst görünümlerle baykuşun kaba ağını iyileştirin. Direct3D-V3 oyulmuş gözler ve katmanlı tüyler ekler, ardından dokusuz bir GLB dışa aktarır.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",

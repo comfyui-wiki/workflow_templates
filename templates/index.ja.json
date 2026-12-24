@@ -10490,7 +10490,7 @@
       {
         "name": "video_wan_idv2v",
         "title": "Wan 2.1 ID-V2V: 動画のスタイル変換",
-        "description": "編集した先頭フレームで晴れた海岸をネオンが光る雨の夜に変え、元の映像に合わせてライダーがヘルメットを脱ぐ動きを再現します。",
+        "description": "編集した先頭フレームで晴れた海岸をネオンが光る雨の夜に変え、元の映像がライダーの動きを導きます。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["スタイル変換","動画から動画へ","Int8"],
@@ -10630,7 +10630,7 @@
       {
         "name": "api_meta_muse_video_2_i2v",
         "title": "Muse Video 2.0：画像から動画へ",
-        "description": "海に沈んだ街を見上げると、窓明かりのともる高層ビルの間をクジラやサメが泳いでいきます。",
+        "description": "海に沈んだ街をアニメーションさせます。窓明かりのともる高層ビルの間をクジラやサメが泳ぎます。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","画像から動画へ"],
@@ -11392,7 +11392,7 @@
       {
         "name": "api_creatify_boreal_h3_image_to_video",
         "title": "Creatify Boreal-H3：画像から動画へ",
-        "description": "友人二人が乗るオープンカーの写真から、海岸道路を見渡す旅のワンシーンを作ります。",
+        "description": "オープンカーに乗る友人二人の写真から始め、リビエラの海岸を見渡す壮大なカットへ切り替えます。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","画像から動画へ"],
@@ -11841,7 +11841,7 @@
       {
         "name": "api_creatify_boreal_h3_text_to_video",
         "title": "Creatify Boreal-H3：テキストから動画へ",
-        "description": "舞台裏で目を合わせた二人の役者が、手をつないで赤い幕を抜け、満員の歌劇場の舞台に立ちます。",
+        "description": "舞台裏で静かに目を合わせた二人の役者が、赤い幕を抜けて満員の歌劇場の舞台に立ちます。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","テキストから動画へ"],
@@ -23309,7 +23309,7 @@
       {
         "name": "3d_direct3d_v3_refine",
         "title": "Direct3D-V3: メッシュの精細化",
-        "description": "正面図と上面図を使い、フクロウの粗いメッシュに目の周りや重なる羽の造形を加え、テクスチャなしの GLB として書き出します。",
+        "description": "正面図と上面図を使い、フクロウの粗いメッシュを精細化します。Direct3D-V3 が彫刻的な目元と重なり合う羽を加え、テクスチャなしの GLB として書き出します。",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",

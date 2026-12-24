@@ -2526,7 +2526,7 @@
       },
       {
         "name": "image_flux2_klein_image_edit_4b_base",
-        "title": "FLUX.2 [Klein] 4B：Edição de Imagem",
+        "title": "FLUX.2 [Klein] 4B: Edição de Imagem",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "description": "Um modelo base menor com uma excepcional Proporção qualidade-tamanho. Ideal para implantação local, ajuste fino em hardware limitado e fluxos de trabalho eficientes de geração e edição.",
@@ -6183,7 +6183,7 @@
       },
       {
         "name": "api_kling_omni_image",
-        "title": "Kling O1：Imagem",
+        "title": "Kling O1: Imagem",
         "description": "Gere imagens de alta qualidade a partir de prompts de texto usando Kling O1, com suporte para até 10 imagens de referência para orientar estilo e conteúdo. Inclui proporções flexíveis e opções de resolução 1K/2K.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -11392,7 +11392,7 @@
       {
         "name": "api_creatify_boreal_h3_image_to_video",
         "title": "Creatify Boreal-H3: Imagem para Vídeo",
-        "description": "Comece com uma foto de duas amigas em um conversível e passe para um plano aberto da estrada litorânea.",
+        "description": "Comece com uma foto de duas amigas em um conversível e corte para uma vista panorâmica da Riviera.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Imagem para Vídeo"],
@@ -23309,7 +23309,7 @@
       {
         "name": "3d_direct3d_v3_refine",
         "title": "Direct3D-V3: Refinamento de malha",
-        "description": "Use as vistas frontal e superior para detalhar os olhos e as camadas de penas de uma coruja. Exporte a malha refinada em GLB sem texturas.",
+        "description": "Refine a malha básica de uma coruja com vistas frontal e superior. O Direct3D-V3 adiciona olhos esculpidos e camadas de penas, depois exporta um GLB sem texturas.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",
