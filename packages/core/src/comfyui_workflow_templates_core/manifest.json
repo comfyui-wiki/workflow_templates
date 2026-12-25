@@ -5856,7 +5856,7 @@
       "assets": [
         {
           "filename": "index.ko.json",
-          "sha256": "66ca2e2ed28029c7daf6ab830b5b2c278ff483221dfd4f8f214692e3145df374"
+          "sha256": "a9ce9718b3e6c0eb794d4e21ef869cd24552bc8aa343d91a8619d4959501d4ee"
         }
       ],
       "cdn": {
@@ -5870,7 +5870,7 @@
       "assets": [
         {
           "filename": "index.mcp.json",
-          "sha256": "7d246181d0cbe8439395f64d684400408bbcc0a1c7b96d77979f01c14ba4f148"
+          "sha256": "757a4d730715746e79c3f1716df76a5554b0addd6ec873aa542567ca0bed7a4e"
         }
       ],
       "cdn": {
