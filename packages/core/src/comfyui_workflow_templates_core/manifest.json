@@ -5870,7 +5870,7 @@
       "assets": [
         {
           "filename": "index.mcp.json",
-          "sha256": "7d246181d0cbe8439395f64d684400408bbcc0a1c7b96d77979f01c14ba4f148"
+          "sha256": "757a4d730715746e79c3f1716df76a5554b0addd6ec873aa542567ca0bed7a4e"
         }
       ],
       "cdn": {
@@ -16145,7 +16145,7 @@
       "assets": [
         {
           "filename": "utility_kandinsky_imagesr_2_0_upscale_image.json",
-          "sha256": "ece492157861e3c9ddfa129e298dae5ed35b2a462f99416d0ad863f30aa486e2"
+          "sha256": "f3e7e6e242973d5a9226d080a0f02ac4621baaae4832d425046a6ddba406b092"
         },
         {
           "filename": "utility_kandinsky_imagesr_2_0_upscale_image-1.webp",
