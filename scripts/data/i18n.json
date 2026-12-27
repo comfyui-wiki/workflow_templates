@@ -5054,7 +5054,7 @@
         "ar": "التحرير الدقيق من إيديوغرام 4.5",
         "pt-BR": "Edição precisa do Ideogram 4.5",
         "fa": "ویرایش دقیق Ideogram 4.5",
-        "it": "Ideogram 4.5 Precise Edit",
+        "it": "Ideogram 4.5: modifica precisa",
         "he": "Ideogram 4.5: עריכה מדויקת",
         "de": "Ideogram 4.5 Präzise Bearbeitung"
       },
@@ -15458,7 +15458,7 @@
         "ar": "تحرير الصور JoyAI",
         "pt-BR": "Edição de Imagem JoyAI",
         "fa": "ویرایش تصویر JoyAI",
-        "it": "JoyAI Image Edit",
+        "it": "JoyAI: Modifica immagine",
         "he": "JoyAI: עריכת תמונה",
         "de": "JoyAI Bildbearbeitung"
       },
@@ -17709,7 +17709,7 @@
         "fa": "SD3.5 Large Blur",
         "it": "SD3.5 Large Blur",
         "he": "SD3.5 Large: טשטוש",
-        "de": "SD3.5 Large Blur"
+        "de": "SD3.5 Large Unschärfe"
       }
     },
     "sd3.5_large_canny_controlnet_example": {
@@ -17781,7 +17781,7 @@
         "fa": "SD3.5 Large Depth",
         "it": "SD3.5 Large Depth",
         "he": "SD3.5 Large: עומק",
-        "de": "SD3.5 Large Depth"
+        "de": "SD3.5 Large Tiefe"
       }
     },
     "sd3.5_simple_example": {
@@ -17815,7 +17815,7 @@
         "es": "SD3.5 Simple",
         "fr": "SD3.5 Simple",
         "fa": "SD3.5 ساده",
-        "it": "SD3.5 Simple",
+        "it": "SD3.5 Semplice",
         "he": "SD3.5 פשוט",
         "de": "SD3.5 Einfach"
       }
@@ -17887,7 +17887,7 @@
         "ar": "SDXL مراجعة أوامر نصية",
         "pt-BR": "Prompts de Texto de Revisão SDXL",
         "fa": "راهنماهای متنی بازبینی SDXL",
-        "it": "SDXL Revision Text Prompts",
+        "it": "SDXL Revision: prompt testuali",
         "he": "SDXL Revision עם פרומפטים",
         "de": "SDXL Revision Text-Prompts"
       }
@@ -17923,7 +17923,7 @@
         "es": "SDXL Simple",
         "fr": "SDXL Simple",
         "fa": "SDXL ساده",
-        "it": "SDXL Simple",
+        "it": "SDXL Semplice",
         "he": "SDXL פשוט",
         "de": "SDXL Einfach"
       }
@@ -20585,7 +20585,7 @@
         "ru": "Заменить продукт в руке (UGC-стиль)",
         "tr": "Elde ürün değişimi, UGC tarzı",
         "ar": "تبديل المنتج في يد الشخصية (أسلوب UGC)",
-        "pt-BR": "Swap Product in Character’s Hand, UGC Style",
+        "pt-BR": "Trocar produto na mão do personagem, estilo UGC",
         "fa": "تعویض محصول در دست شخصیت، سبک UGC",
         "it": "Sostituisci il prodotto in mano al personaggio, stile UGC",
         "he": "החלפת מוצר ביד של דמות, בסגנון UGC",
@@ -21003,7 +21003,7 @@
         "pt-BR": "Geração de Vídeo com Injeção de Ruído",
         "fa": "تولید ویدیو با نویز تزریقی",
         "it": "VideoGen con rumore iniettato",
-        "he": "Noise Injected VideoGen",
+        "he": "יצירת וידאו עם הזרקת רעש",
         "de": "Rauschinjizierte Videoerzeugung"
       },
       "description": {
@@ -25197,7 +25197,7 @@
         "fa": "Wan 2.1 Fun Camera 1.3B",
         "it": "Wan 2.1 Fun Camera 1.3B",
         "he": "Wan 2.1 Fun Camera 1.3B",
-        "de": "Wan 2.1 Fun Camera 1.3B"
+        "de": "Wan 2.1 Fun Kamera 1.3B"
       }
     },
     "video_wan2.1_fun_camera_v1.1_14B": {
@@ -25233,7 +25233,7 @@
         "fa": "Wan 2.1 Fun Camera 14B",
         "it": "Wan 2.1 Fun Camera 14B",
         "he": "Wan 2.1 Fun Camera 14B",
-        "de": "Wan 2.1 Fun Camera 14B"
+        "de": "Wan 2.1 Fun Kamera 14B"
       }
     },
     "video_wan21_scail2_character_replacement": {
@@ -25485,7 +25485,7 @@
         "fa": "Wan 2.2 14B Fun Control",
         "it": "Wan 2.2 14B Fun Control",
         "he": "Wan 2.2 14B Fun Control",
-        "de": "Wan 2.2 14B Fun Control"
+        "de": "Wan 2.2 14B Fun Steuerung"
       }
     },
     "video_wan2_2_14B_fun_inpaint": {
@@ -25665,7 +25665,7 @@
         "fa": "وان ۲.۲ ۵بی کنترل سرگرم‌کننده",
         "it": "Wan 2.2 5B Fun Control",
         "he": "Wan 2.2 5B Fun Control",
-        "de": "Wan 2.2 5B Fun Control"
+        "de": "Wan 2.2 5B Fun Steuerung"
       }
     },
     "video_wan2_2_5B_fun_inpaint": {
@@ -26025,7 +26025,7 @@
         "fa": "Wan2.1 VACE کنترل ویدیو",
         "it": "Wan2.1 VACE: Video di controllo",
         "he": "Wan2.1 VACE: וידאו בקרה",
-        "de": "Wan2.1 VACE Control Video"
+        "de": "Wan2.1 VACE Steuerungsvideo"
       }
     },
     "video_wan_vace_flf2v": {
@@ -29805,7 +29805,7 @@
         "fa": "با عکس مرجع یک یا دو نفر را جایگزین کنید و حرکت‌ها، حرکت دوربین و صدا را حفظ کنید. برای آزمون بازیگری در متن درخواست مشخص کنید چه کسی در هر نما عوض شود.",
         "it": "Sostituisci una o due persone a partire da foto mantenendo gesti, movimenti di camera e audio. Per le prove di casting, indica chi sostituire in ogni inquadratura.",
         "he": "החליפו אדם אחד או שניים לפי תמונות תוך שמירה על התנועות, תנועת המצלמה והצליל המקורי. למבחני ליהוק ציינו בהנחיה את מי להחליף בכל שוט.",
-        "de": "Ersetzen Sie eine oder zwei Personen anhand von Fotos. Bewegungen, Kameraführung und Ton bleiben erhalten. Für Besetzungsproben legen Sie im Prompt fest, wer in welcher Einstellung ersetzt wird."
+        "de": "Teste verschiedene Besetzungsvarianten mit Pruna P-Video-2 Pro Replace. Nutze ein oder zwei Porträts und einen Prompt, um festzulegen, wer in welcher Einstellung wechselt, während originale Bewegung, Kameraführung und Ton erhalten bleiben."
       }
     },
     "api_pruna_p_video_2_pro_lipsync": {
@@ -29841,7 +29841,7 @@
         "fa": "برای دوبله یا اصلاح دیالوگ، حرکت لب‌های یک نفر را با ضبط جدید هماهنگ کنید. ضبط جدید جای صدای اصلی را می‌گیرد و فایل کوتاه‌تر مدت خروجی را تعیین می‌کند.",
         "it": "Sincronizza le labbra di una persona con una nuova registrazione per il doppiaggio o per correggere le battute. La registrazione sostituisce la traccia audio e il file più breve determina la durata.",
         "he": "התאימו את תנועות השפתיים של דובר אחד להקלטה חדשה לדיבוב או לשינוי הדיאלוג. ההקלטה מחליפה את פס הקול והקובץ הקצר יותר קובע את משך הסרטון.",
-        "de": "Passen Sie die Lippenbewegungen einer Person für Synchronfassungen oder geänderte Dialoge an eine neue Aufnahme an. Sie ersetzt die Tonspur und die kürzere Datei bestimmt die Länge."
+        "de": "Pruna P-Video-2 Pro Lipsync passt die Lippenbewegungen einer Person für Synchronfassungen oder geänderte Dialoge an eine neue Aufnahme an. Die Aufnahme ersetzt die Tonspur und der kürzere Input bestimmt die endgültige Länge."
       }
     },
     "api_pruna_p_video_2_pro_reference": {
@@ -32056,7 +32056,7 @@
         "pt-BR": "Rodin 3D: Low-Poly inteligente",
         "it": "Rodin 3D: Low-Poly intelligente",
         "he": "Rodin 3D: Low-Poly חכם",
-        "de": "Rodin 3D: Smart Low-Poly"
+        "de": "Rodin 3D: Smartes Low-Poly"
       },
       "description": {
         "en": "Rebuild any object as a clean low-poly mesh with fresh PBR textures: one to five photos go in and a GLB with a set triangle budget comes out, ready for real-time scenes.",

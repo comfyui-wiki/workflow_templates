@@ -18547,7 +18547,7 @@
       },
       {
         "name": "templates_mjm_Injected",
-        "title": "Noise Injected VideoGen",
+        "title": "יצירת וידאו עם הזרקת רעש",
         "description": "מעלים תמונת פתיחה ווידאו מסכה כדי להגדיר את אזור ההזרקה. נוצר וידאו דינמי על ידי הזרקת תבניות רעש מווידאו רעש ייעודי, עם פרומפטים שנוצרים אוטומטית ב-AI.",
         "mediaType": "image",
         "mediaSubtype": "webp",
