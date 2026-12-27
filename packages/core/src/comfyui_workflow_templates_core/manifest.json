@@ -5758,7 +5758,7 @@
       "assets": [
         {
           "filename": "index.de.json",
-          "sha256": "30189431bca7d9499f32ad8b0577e71e2e4c66f000549442aff69af5b59febc0"
+          "sha256": "cc9d1c12a0e565590f64ebac3d3ee62c5aeda41e24db453f9b39c216b2ef06f1"
         }
       ],
       "cdn": {
@@ -5814,7 +5814,7 @@
       "assets": [
         {
           "filename": "index.he.json",
-          "sha256": "d13db1181d4d08a3f072ed00191c01e6c4a12538cc448ab9194402c6a4139604"
+          "sha256": "3fb0056ed5a29d6a8c2f954f262542e0a584429f887fe53b814decc747114edf"
         }
       ],
       "cdn": {
@@ -5828,7 +5828,7 @@
       "assets": [
         {
           "filename": "index.it.json",
-          "sha256": "7d3a97fbdcd84a6e5951d01dcc7099bba183f3510337c58b1c69a49260ed2720"
+          "sha256": "b2c7d73f57561ce8afc31a8162d5fe935f6ce42960d5fecdd4f490711597310a"
         }
       ],
       "cdn": {
@@ -5870,7 +5870,7 @@
       "assets": [
         {
           "filename": "index.mcp.json",
-          "sha256": "7d246181d0cbe8439395f64d684400408bbcc0a1c7b96d77979f01c14ba4f148"
+          "sha256": "bf3a0389449c728387aa2fbddd23048a5db3b75930f8e630bb57d2430bf1a2a0"
         }
       ],
       "cdn": {
@@ -5884,7 +5884,7 @@
       "assets": [
         {
           "filename": "index.pt-BR.json",
-          "sha256": "5ceba08feffba1da07c56ce7639634760d8b15d0e040db8e8f7ffd18b736641d"
+          "sha256": "4f9311ad73333a87b8629d420688b1babbcf923e9fe8411aad088c1cf36c3502"
         }
       ],
       "cdn": {

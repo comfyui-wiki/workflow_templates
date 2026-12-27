@@ -4268,7 +4268,7 @@
       },
       {
         "name": "sdxl_simple_example",
-        "title": "SDXL Simple",
+        "title": "SDXL Semplice",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "description": "Genera immagini di alta qualità usando SDXL.",
@@ -4320,7 +4320,7 @@
       },
       {
         "name": "api_ideogram_v4_5_precise_image_edit",
-        "title": "Ideogram 4.5 Precise Edit",
+        "title": "Ideogram 4.5: modifica precisa",
         "description": "Genera un'immagine modificata con precisione da un prompt testuale e fino a cinque immagini di input con Ideogram 4.5, dove l'immagine 1 è quella da modificare e le immagini 2-5 sono riferimenti opzionali. Cambia solo ciò che il prompt richiede, quindi i pixel non toccati restano identici e l'output mantiene le dimensioni dell'immagine 1, con una scelta tra livelli di qualità. Ideale per ricolorare prodotti e sostituire materiali, sostituire un elemento di una foto senza alterarne luce, sfondo o inquadratura, e ritocchi che devono lasciare intatto il resto dell'immagine.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -5123,7 +5123,7 @@
       },
       {
         "name": "sdxl_revision_text_prompts",
-        "title": "SDXL Revision Text Prompts",
+        "title": "SDXL Revision: prompt testuali",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "description": "Genera immagini trasferendo concetti da immagini di riferimento con SDXL Revision.",
@@ -5154,7 +5154,7 @@
       },
       {
         "name": "sd3.5_simple_example",
-        "title": "SD3.5 Simple",
+        "title": "SD3.5 Semplice",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "description": "Genera immagini usando SD 3.5.",
@@ -5898,7 +5898,7 @@
       },
       {
         "name": "image_joyai_image_edit",
-        "title": "JoyAI Image Edit",
+        "title": "JoyAI: Modifica immagine",
         "description": "Modifica immagini seguendo istruzioni in linguaggio naturale con JoyAI-Image-Edit, che sfrutta la comprensione multimodale per modifiche precise e spazialmente consapevoli. Questo workflow prende un'immagine di riferimento e produce un'immagine modificata più una vista di confronto affiancata. Ideale per ritocchi guidati da istruzioni, sostituzione di oggetti in regioni specifiche e aggiustamenti complessi di scena che richiedono ancoraggio relazionale.",
         "mediaType": "image",
         "mediaSubtype": "webp",

@@ -5097,7 +5097,7 @@
       },
       {
         "name": "sd3.5_large_depth",
-        "title": "SD3.5 Large Depth",
+        "title": "SD3.5 Large Tiefe",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "description": "Erzeuge Bilder, gesteuert durch Tiefeninformationen, mit SD 3.5.",
@@ -6712,7 +6712,7 @@
       },
       {
         "name": "sd3.5_large_blur",
-        "title": "SD3.5 Large Blur",
+        "title": "SD3.5 Large Unschärfe",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "description": "Erzeuge Bilder, gesteuert durch unscharfe Referenzbilder, mit SD 3.5.",
@@ -11654,7 +11654,7 @@
       },
       {
         "name": "video_wan_vace_14B_v2v",
-        "title": "Wan2.1 VACE Control Video",
+        "title": "Wan2.1 VACE Steuerungsvideo",
         "description": "Erzeuge Videos durch Steuerung von Eingabevideos und Referenzbildern mit Wan VACE.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -14819,7 +14819,7 @@
       },
       {
         "name": "video_wan2_2_14B_fun_control",
-        "title": "Wan 2.2 14B Fun Control",
+        "title": "Wan 2.2 14B Fun Steuerung",
         "description": "Erzeuge Videos mit Steuerung durch Pose, Tiefe und Kanten mit Wan 2.2 Fun Control.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -15421,7 +15421,7 @@
       },
       {
         "name": "video_wan2_2_5B_fun_control",
-        "title": "Wan 2.2 5B Fun Control",
+        "title": "Wan 2.2 5B Fun Steuerung",
         "description": "Mehrfach konditionierte Videosteuerung mit Pose-, Tiefen- und Kantenführung. Kompakte 5B-Größe für experimentelle Entwicklung.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -16946,7 +16946,7 @@
       },
       {
         "name": "video_wan2.1_fun_camera_v1.1_14B",
-        "title": "Wan 2.1 Fun Camera 14B",
+        "title": "Wan 2.1 Fun Kamera 14B",
         "description": "Erzeuge hochwertige Videos mit fortschrittlicher Kamerasteuerung mit dem vollen 14B-Modell",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -18113,7 +18113,7 @@
       },
       {
         "name": "video_wan2.1_fun_camera_v1.1_1.3B",
-        "title": "Wan 2.1 Fun Camera 1.3B",
+        "title": "Wan 2.1 Fun Kamera 1.3B",
         "description": "Erzeuge dynamische Videos mit filmischen Kamerabewegungen mit dem Wan 2.1 Fun Camera 1.3B-Modell.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -25287,7 +25287,7 @@
       },
       {
         "name": "api_rodin3d_polygen",
-        "title": "Rodin 3D: Smart Low-Poly",
+        "title": "Rodin 3D: Smartes Low-Poly",
         "description": "Baue jedes Objekt als sauberes Low-Poly-Mesh mit frischen PBR-Texturen neu auf: Ein bis fünf Fotos gehen hinein und ein GLB mit festem Dreiecksbudget kommt heraus, bereit für Echtzeitszenen.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -28456,7 +28456,7 @@
       {
         "name": "api_pruna_p_video_2_pro_replace",
         "title": "Personen im Video ersetzen: Pruna P-Video-2 Pro Replace",
-        "description": "Ersetzen Sie eine oder zwei Personen anhand von Fotos. Bewegungen, Kameraführung und Ton bleiben erhalten. Für Besetzungsproben legen Sie im Prompt fest, wer in welcher Einstellung ersetzt wird.",
+        "description": "Teste verschiedene Besetzungsvarianten mit Pruna P-Video-2 Pro Replace. Nutze ein oder zwei Porträts und einen Prompt, um festzulegen, wer in welcher Einstellung wechselt, während originale Bewegung, Kameraführung und Ton erhalten bleiben.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Charakteraustausch","Videobearbeitung"],
@@ -28502,7 +28502,7 @@
       {
         "name": "api_pruna_p_video_2_pro_lipsync",
         "title": "Lippensynchronisation: Pruna P-Video-2 Pro Lipsync",
-        "description": "Passen Sie die Lippenbewegungen einer Person für Synchronfassungen oder geänderte Dialoge an eine neue Aufnahme an. Sie ersetzt die Tonspur und die kürzere Datei bestimmt die Länge.",
+        "description": "Pruna P-Video-2 Pro Lipsync passt die Lippenbewegungen einer Person für Synchronfassungen oder geänderte Dialoge an eine neue Aufnahme an. Die Aufnahme ersetzt die Tonspur und der kürzere Input bestimmt die endgültige Länge.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Lip-Sync","Videobearbeitung"],
