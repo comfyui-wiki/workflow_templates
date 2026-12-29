@@ -402,7 +402,7 @@
       },
       {
         "name": "image_qwen_image_2_1_turbo_image_edit",
-        "title": "Qwen Image 2.1 Turbo : Contrôle d'image",
+        "title": "Qwen Image 2.1 Turbo : Édition d'image",
         "description": "Modifiez des images avec Qwen-Image-2.1 en fournissant deux images de référence via un seul checkpoint qui gère à la fois la génération et l'édition, puis en comparant le résultat avec l'original. Idéal pour les retouches cohérentes de personnages, la composition de détourages produits avec une transparence réelle et les passes de transfert de style en 2K natif",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -573,7 +573,7 @@
       },
       {
         "name": "api_bfl_flux3_1_image_edit",
-        "title": "FLUX 3.1 Image : Contrôle d'image",
+        "title": "FLUX 3.1 Image : Édition d'image",
         "description": "Modifiez une photo en décrivant un seul changement avec FLUX 3.1 Image et gardez tout le reste : coiffure, tenue ou décor, tandis que le visage, la pose et la direction de la lumière restent identiques. La sortie conserve la taille et le cadrage de l'entrée, le résultat peut donc être réinjecté pour l'édition suivante. Une image jusqu'en 4K est produite. Idéal pour le développement de looks, les essais de garde-robe et les changements de décor sur une prise validée.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -798,7 +798,7 @@
       },
       {
         "name": "api_nano_banana_2_1_image_edit",
-        "title": "Nano Banana 2.1 : Contrôle d'image",
+        "title": "Nano Banana 2.1 : Édition d'image",
         "description": "Modifiez des images avec le langage naturel et des retouches locales basées sur des masques, propulsées par Nano Banana 2.1, en prenant une image d'entrée et en renvoyant un résultat modifié accompagné d'une vue de comparaison côte à côte. Idéal pour les affiches de marketing de marque, les photos de produits e-commerce et les retouches multi-tours où les sujets et le texte doivent rester cohérents.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -1459,7 +1459,7 @@
       },
       {
         "name": "api_bfl_flux3_image_edit",
-        "title": "FLUX 3 Image : Contrôle d'image",
+        "title": "FLUX 3 Image : Édition d'image",
         "description": "Modifiez ou combinez jusqu'à dix images de référence à partir d'une instruction textuelle avec FLUX 3 Image, en les référençant dans le prompt comme image 1, image 2, etc. Une image est générée dans l'un des seize formats d'image et jusqu'en 4K, avec la recherche web et d'images activée par défaut. Idéal pour les modifications cohérentes de personnages, le placement de produits et d'objets, et la composition de scènes multi-références.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -1845,7 +1845,7 @@
       {
         "name": "image_moss_image_color_depth_control",
         "title": "MOSS-Image : Contrôle de la couleur et de la profondeur",
-        "description": "Reposez et restylez une photo de référence avec MOSS-Image : le Graphique estime la géométrie de la référence avec MoGe 3, puis génère un nouveau Contrôle d'image qui conserve la pose, le cadrage et la silhouette, tandis que le prompt décide du personnage, de la garde-robe, du décor et de la lumière. Un adaptateur LoRA de contrôle couleur/profondeur permet au modèle de suivre la carte estimée, et le connecteur de carte de couleur est là pour les dispositions peintes par régions.",
+        "description": "Reposez et restylez une photo de référence avec MOSS-Image : le Graphique estime la géométrie de la référence avec MoGe 3, puis génère une nouvelle image qui conserve la pose, le cadrage et la silhouette, tandis que le prompt décide du personnage, de la garde-robe, du décor et de la lumière. Un adaptateur LoRA de contrôle couleur/profondeur permet au modèle de suivre la carte estimée, et le connecteur de carte de couleur est là pour les dispositions peintes par régions.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",
@@ -1879,7 +1879,7 @@
       },
       {
         "name": "api_krea3_image_edit",
-        "title": "Krea 3 : Contrôle d'image",
+        "title": "Krea 3 : Édition d'image",
         "description": "Effectuez des retouches régionales ciblées sur une image avec Krea 3, en ne modifiant que les zones que vous spécifiez tandis que le reste de l'image reste intact. Une image entre et une image modifiée sort. Idéal pour la remise en scène de produits e-commerce, le rééclairage de mode et de portraits, et le travail d'esquisse à rendu architectural.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -2006,7 +2006,7 @@
       {
         "name": "api_openai_gpt_image_25_sunburst_t2i",
         "title": "GPT Image 2.5 Sunburst : Texte en Image",
-        "description": "GPT Image 2.5 Sunburst est un modèle de contrôle d'image et de génération haute fidélité pour créer des visuels soignés et riches en détails. Il préserve l'identité du sujet, les matériaux complexes, la cohérence de l'éclairage et la structure de la scène au fil des itérations. Convient au raffinement de concepts, aux visuels de produits, aux scènes de personnages, aux arrière-plans cinématographiques et aux œuvres terminées nécessitant précision, réalisme et profondeur visuelle.",
+        "description": "GPT Image 2.5 Sunburst est un modèle d'édition d'image et de génération haute fidélité pour créer des visuels soignés et riches en détails. Il préserve l'identité du sujet, les matériaux complexes, la cohérence de l'éclairage et la structure de la scène au fil des itérations. Convient au raffinement de concepts, aux visuels de produits, aux scènes de personnages, aux arrière-plans cinématographiques et aux œuvres terminées nécessitant précision, réalisme et profondeur visuelle.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Texte vers Image"],
@@ -2064,7 +2064,7 @@
       },
       {
         "name": "image_fibo2_edit_turbo_pe",
-        "title": "Fibo 2.0 Turbo : Contrôle d'image",
+        "title": "Fibo 2.0 Turbo : Édition d'image",
         "description": "Modifiez une image avec Fibo 2.0 Edit Turbo (int8) à poids ouverts en local et un enrichisseur de prompt optionnel : un LLM de vision local lit l'image de référence et réécrit votre instruction en la légende structurée sur laquelle Fibo 2.0 a été entraîné avant que TextEncodeFibo2 n'échantillonne 4 étapes à CFG 1. Désactivez l'enrichisseur pour fournir votre prompt brut, et comparez le résultat à la source dans le nœud de comparaison d'images intégré. Idéal pour des retouches rapides basées sur des instructions qui préservent l'identité et la composition.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -2100,7 +2100,7 @@
       },
       {
         "name": "image_fibo2_edit_dev_pe",
-        "title": "Fibo 2.0 Dev : Contrôle d'image",
+        "title": "Fibo 2.0 Dev : Édition d'image",
         "description": "Le même graphique que le modèle Turbo chargé avec les poids complets non distillés de Fibo 2.0 Dev : 50 étapes à CFG 5 avec le négatif structuré de Bria, pour les retouches les plus propres lorsque le temps d'échantillonnage n'est pas la contrainte. L'amplificateur de prompt optionnel réécrit l'instruction en une légende structurée ; désactivez-le pour échantillonner le prompt brut.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -2560,7 +2560,7 @@
       },
       {
         "name": "image_anima_lllite_image_inpainting",
-        "title": "Anima Lllite: Contrôle d'image inpainting",
+        "title": "Anima Lllite: Inpainting d'image",
         "description": "Inpaintez des images d'anime avec Anima LLLite, une variante légère de ControlNet qui applique des corrections de bas rang pour une édition précise basée sur un masque. Entrez 1 image et recevez 1 Sortie inpaintée plus une vue de comparaison. Idéal pour corriger les Détails des personnages, supprimer les objets indésirables des scènes d'anime et restaurer l'Arrière-plan de manière transparente.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -2718,7 +2718,7 @@
       {
         "name": "api_tencent_hy_image_3_5_preview_image_edit",
         "title": "HY Image 3.5 Preview : Modification d'image",
-        "description": "Modifiez des images avec le modèle HY Image 3.5 APERÇU, qui comprend en profondeur l'intention de l'Utilisateur grâce à une organisation optimisée du texte et de l'image pour offrir des résultats de haute qualité. Prend 1 Contrôle d'image en Entrée et produit 1 Contrôle d'image en Sortie. Idéal pour la retouche de portraits, les affiches commerciales et les supports marketing cinéma/TV.",
+        "description": "Modifiez des images avec le modèle HY Image 3.5 Preview, qui comprend en profondeur l'intention de l'utilisateur grâce à une organisation optimisée du texte et de l'image pour offrir des résultats de haute qualité. Prend 1 image en entrée et produit 1 image en sortie. Idéal pour la retouche de portraits, les affiches commerciales et les supports marketing cinéma/TV.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Édition d'image"],
@@ -2743,7 +2743,7 @@
       },
       {
         "name": "api_bytedance_seedream_5_0_flash_image_edit",
-        "title": "Seedream 5.0 Flash : Contrôle d'image",
+        "title": "Seedream 5.0 Flash : Édition d'image",
         "description": "Modifiez et générez des images avec Seedream 5.0 Flash, en transformant une seule image d'entrée en une sortie raffinée avec un éclairage cinématographique, un rendu de texte précis et des résolutions allant jusqu'à 2K.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -2870,7 +2870,7 @@
       },
       {
         "name": "api_qwen3_image_edit",
-        "title": "Qwen Image 3.0 Pro : Contrôle d'image",
+        "title": "Qwen Image 3.0 Pro : Édition d'image",
         "description": "Qwen Image 3.0 Pro effectue une édition d'image avancée avec une riche entrée multi-images, générant des mises en page complexes comme des journaux, des storyboards, des menus et des examens en une seule passe tout en préservant les détails fins jusqu'à un texte de 10px, des micro-expressions et des cheveux individuels. Prend en charge le rendu natif dans 12 langues avec une simulation réaliste de pages web, de jeux et de flux en direct. Idéal pour la production de contenu professionnel, les maquettes d'interface et les images commerciales haute fidélité nécessitant des détails authentiques.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -3919,7 +3919,7 @@
       },
       {
         "name": "api_ideogram_v4_5_image_edit",
-        "title": "Ideogram 4.5 : Contrôle d'image",
+        "title": "Ideogram 4.5 : Édition d'image",
         "description": "Générer des images modifiées ou combinées à partir d'un prompt texte et jusqu'à cinq images d'entrée avec Ideogram 4.5, où l'image 1 est l'image à modifier et les images 2-5 sont des références de design, de matériau ou de couleur. La taille de la toile, le niveau de qualité et la graine sont ajustables, et une image est générée en sortie. Idéal pour les échanges de produits et de tenues, l'application d'un design ou d'une palette de référence à une photo existante, et la recomposition d'une prise de vue dans un rapport d'aspect différent.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -4196,7 +4196,7 @@
       },
       {
         "name": "image_ming_image_01_design_image_edit",
-        "title": "Ming Contrôle d'image 0.2 Design : Modification d'image",
+        "title": "Ming Image 0.2 Design : Édition d'image",
         "description": "Modifiez une image existante avec Ming Image 0.2 Design, un modèle 6B optimisé pour l'UI, les infographies et les affiches. Il prend une image d'entrée ainsi que les cadres que vous dessinez dessus — position, description et palette de couleurs — et les reconstruit en une légende couche par couche, renvoyant une image re-rendue. Idéal pour remettre en scène une mise en page, des re-rendus de style affiche et transformer une photographie en une composition designée.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -4383,7 +4383,7 @@
       },
       {
         "name": "image_anima_lllite_any_control_to_image",
-        "title": "Anima Lllite: Tout Contrôle d'image",
+        "title": "Anima Lllite: Tout contrôle vers image",
         "description": "Applique un contrôle conditionnel léger, de type LoRA, aux images de style anime Anima-Base v1.0 à l'aide de ControlNet-LLLite, en acceptant une entrée de conditionnement et un masque optionnel pour l'inpainting afin de produire une seule sortie. Idéal pour l'inpainting d'anime avec masquage dynamique, le transfert de style à partir de dessins au trait ou d'esquisses en niveaux de gris, et la génération contrôlée de personnages dans des compositions multi-scènes.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -4775,7 +4775,7 @@
       },
       {
         "name": "image_anima_lllite_depth_control_to_image",
-        "title": "Anima Lllite: Contrôle d'image en profondeur",
+        "title": "Anima Lllite: Contrôle de profondeur vers image",
         "description": "Générer des illustrations de style anime à partir d'une carte de profondeur en utilisant le modèle Anima LLLite, qui applique une correction légère de ControlNet pour un contrôle spatial précis. Entrée de 1 image pour produire 2 sorties d'image plus une vue comparative. Idéal pour la reconstruction de scènes 3D, les passes de profondeur VFX et la préparation d'actifs AR.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -4871,7 +4871,7 @@
       },
       {
         "name": "image_kandinsky5_t2i",
-        "title": "Kandinsky 5.0 Contrôle d'image Lite : texte vers image",
+        "title": "Kandinsky 5.0 Image Lite : texte vers image",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["Image","Texte vers Image"],
@@ -5231,7 +5231,7 @@
       },
       {
         "name": "image_mage_flow_edit_turbo_int8",
-        "title": "Mage-Flow-Edit Turbo: Contrôle d'image",
+        "title": "Mage-Flow-Edit Turbo : Édition d'image",
         "description": "Modifiez des images à l'aide d'une photo de référence et d'instructions textuelles avec le modèle Mage-Flow-Edit Turbo, un modèle distillé de 4B paramètres qui produit des résultats en seulement 4 étapes. Il prend 1 à 3 images de référence et un prompt textuel en Entrée, puis génère une image modifiée correspondant à vos instructions. Idéal pour les transferts de style rapides, les remplacements d'Arrière-plan et les sessions de retouche photo interactives.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -5898,7 +5898,7 @@
       },
       {
         "name": "image_joyai_image_edit",
-        "title": "Contrôle d'image JoyAI",
+        "title": "Édition d'image JoyAI",
         "description": "Modifiez des images en suivant des instructions en langage naturel avec JoyAI-Image-Edit, qui exploite la compréhension multimodale pour des modifications précises et spatialement conscientes. Ce flux de travail prend une image de référence et produit une image modifiée en sortie ainsi qu'une vue de comparaison côte à côte. Idéal pour la retouche guidée par instructions, le remplacement d'objets dans des régions spécifiques et les ajustements de scènes complexes nécessitant un ancrage relationnel.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -6103,7 +6103,7 @@
       },
       {
         "name": "image_mage_flow_edit_int8",
-        "title": "Mage-Flow-Edit: Contrôle d'image",
+        "title": "Mage-Flow-Edit : Édition d'image",
         "description": "Modifiez des images en suivant des instructions en langage naturel avec Mage-Flow-Edit, un modèle basé sur des instructions qui gère le remplacement d'arrière-plan, les changements de style, les modifications localisées et la restauration à l'aide de jusqu'à trois images de référence. Le flux de travail prend une image d'entrée et produit une sortie modifiée ainsi qu'une vue de comparaison côte à côte. Idéal pour la retouche photo créative, le stylisme d'images de produits et la restauration de photos anciennes ou endommagées.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -6285,7 +6285,7 @@
         "mediaType": "image",
         "mediaSubtype": "webp",
         "thumbnailVariant": "compareSlider",
-        "description": "Contrôle d'image génération à l'aide des modèles Qwen-Image ControlNet. Prend en charge les contrôles canny, profondeur et inpainting via le patching de modèles.",
+        "description": "Contrôlez la génération d'images à l'aide des modèles Qwen-Image ControlNet. Prend en charge les contrôles canny, profondeur et inpainting via le patching de modèles.",
         "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image",
         "tags": ["Texte vers Image","Image","ControlNet"],
         "models": ["Qwen-Image"],
@@ -7325,7 +7325,7 @@
       },
       {
         "name": "api_openrouter_mai_image_26_image_edit",
-        "title": "MAI Image 2.6 : Contrôle d'image",
+        "title": "MAI Image 2.6 : Édition d'image",
         "description": "Modifiez des images avec MAI Image 2.6, le modèle phare de Microsoft pour l'édition d'images, qui combine deux images de référence en une seule sortie affinée. Idéal pour la composition multi-références, le restylage visuel de produits et le design de texte dans l'image.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -7391,7 +7391,7 @@
       },
       {
         "name": "api_openrouter_mai_image_26_flash_image_edit",
-        "title": "MAI Contrôle d'image 2.6 Flash : Modification d'image",
+        "title": "MAI Image 2.6 Flash : Édition d'image",
         "description": "Modifiez des images avec MAI Image 2.6 Flash, le modèle rapide d'image vers image de Microsoft qui transforme une seule image d'entrée en une sortie affinée. Idéal pour les retouches rapides, les ajustements de style et l'itération rapide de concepts.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -9482,7 +9482,7 @@
       },
       {
         "name": "utility_recraft_crisp_image_upscale",
-        "title": "Agrandir Contrôle d'image : Recraft Net",
+        "title": "Agrandissement d'image : Recraft Crisp",
         "description": "Téléversez une image basse résolution ou bruitée pour la restaurer et l'agrandir. Générez une sortie haute résolution avec des détails améliorés, des artefacts réduits et un aspect naturel préservé.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -9564,7 +9564,7 @@
       },
       {
         "name": "api_wavespeed_seedvr2_ai_image_fix",
-        "title": "Agrandir Contrôle d'image : WaveSpeed SeedVR2",
+        "title": "Agrandissement d'image : WaveSpeed SeedVR2",
         "description": "Téléversez une image générée par IA pour restaurer les détails et l'agrandir. Le flux de travail préserve les couleurs et la netteté tout en minimisant les artefacts. La sortie est une version agrandie de haute qualité de votre entrée.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -17105,7 +17105,7 @@
       {
         "name": "api_pruna_p_video_t2v",
         "title": "Pruna P-Video 2 : texte vers vidéo",
-        "description": "Générer des Vidéos à partir d'un seul prompt avec Pruna P-Video-2, produisant des clips de 1 à 20 secondes jusqu'à 1080p à 48 fps avec audio natif, incluant ambiance, effets sonores et dialogue synchronisé sur les lèvres à partir d'une Contrôle d'image de dernière image optionnelle. Idéal pour les courts narratifs, les affiches animées, les B-roll publicitaires et les plans de dialogue.",
+        "description": "Générer des Vidéos à partir d'un seul prompt avec Pruna P-Video-2, produisant des clips de 1 à 20 secondes jusqu'à 1080p à 48 fps avec audio natif, incluant ambiance, effets sonores et dialogue synchronisé sur les lèvres à partir d'une image de dernière trame optionnelle. Idéal pour les courts narratifs, les affiches animées, les B-roll publicitaires et les plans de dialogue.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Texte vers Vidéo"],
@@ -17661,7 +17661,7 @@
       },
       {
         "name": "api_sync_so_talking_image",
-        "title": "Synchronisation 3 : Contrôle d'image",
+        "title": "Sync 3 : Image parlante",
         "description": "Générer une vidéo de tête parlante à partir d'une seule photo de visage et d'un clip audio, avec les mouvements des lèvres et du bas du visage précisément synchronisés avec la parole. Ce processus génère une vidéo à partir d'une image et d'une entrée audio, en laissant les mains, les produits et l'arrière-plan complètement inchangés. Idéal pour les démos de produits, les présentations e-commerce et les vidéos marketing où une photo statique tenant un produit est associée à une voix off.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22280,7 +22280,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_ta2a",
-        "title": "Graine Audio 1.0 : Texte + Audio vers Audio",
+        "title": "Seed Audio 1.0 : Texte + Audio vers Audio",
         "description": "Téléversez un clip audio de référence et écrivez un prompt textuel pour cloner la voix dans une nouvelle scène. Générez des dialogues, de la musique d'arrière-plan et des effets sonores avec jusqu'à 3 voix de référence.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22398,7 +22398,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_t2a",
-        "title": "Graine Audio 1.0 : Texte vers Audio",
+        "title": "Seed Audio 1.0 : Texte vers Audio",
         "description": "Entrez un prompt textuel pour générer de la parole, un dialogue, une musique d'arrière-plan et des effets sonores dans un seul fichier audio. Décrivez les voix, les émotions et les détails de la scène pour créer un audio multi-locuteur jusqu'à 2 minutes.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22420,7 +22420,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_ti2a",
-        "title": "Graine Audio 1.0 : Texte + Contrôle d'image en Audio",
+        "title": "Seed Audio 1.0 : Texte + Image vers Audio",
         "description": "Téléversez une image de personnage et rédigez un prompt textuel pour générer de l'audio. Le modèle dérive la voix de votre image, puis produit de la parole, de l'ambiance, de la musique de fond et des effets sonores.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -23237,7 +23237,7 @@
       },
       {
         "name": "3d_pixal3d_trellis2_image_to_model",
-        "title": "Pixal3D & TRELLIS.2 : Contrôle d'image au modèle",
+        "title": "Pixal3D & TRELLIS.2 : De l'image au modèle",
         "description": "Téléversez une seule image. Générez un Modèle 3D haute fidélité avec des textures PBR en utilisant Pixal3D ou TRELLIS.2, basculé par un simple interrupteur. Les deux pipelines partagent le même encodeur DINOv3 et les VAE de forme/texture ; Pixal3D ajoute une estimation de Caméra MoGe pour une géométrie alignée sur les pixels. Comprend la suppression de l’arrière-plan et un pipeline complet de post-traitement du MAILLAGE : remaillage, décimation, dépliage UV et cuisson de textures.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -23416,7 +23416,7 @@
       },
       {
         "name": "3d_idol_image_to_gaussian_splat",
-        "title": "Idol : Contrôle d'image vers Gaussian Splat",
+        "title": "Idol : De l'image au Gaussian Splat",
         "description": "Transformez une seule image en un splat gaussien 3D avec Idol, le fine-tuning de TripoSplat par Comfy-Org : BiRefNet supprime l'arrière-plan, DINOv3 et le VAE de Flux2 encodent la vue, et une passe décode un splat de 262k points. Exporte un splat .spz, un aperçu orbital et un maillage .glb expérimental. Idéal pour les personnages et accessoires stylisés.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -24671,7 +24671,7 @@
       },
       {
         "name": "api_tripo_p2_image_to_model",
-        "title": "Tripo P2 : Contrôle d'image vers modèle",
+        "title": "Tripo P2 : De l'image au modèle",
         "description": "Générez un Modèle 3D prêt pour la production à partir d'une seule image de référence avec Tripo P2.0 Preview, qui construit une topologie native en quads avec un flux d'arêtes propre adapté au rigging et à l'animation. Il prend 1 image d'entrée, avec des références multi-vues optionnelles pour une meilleure précision latérale et arrière. Idéal pour les personnages et props de jeux, les ressources mécaniques hard-surface et les pipelines temps réel à haut volume.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -24942,8 +24942,8 @@
       },
       {
         "name": "api_meshy_t2_5_smart_topology_i2m",
-        "title": "Meshy T2.5 : Contrôle d'image vers modèle (topologie intelligente)",
-        "description": "Générez un Modèle 3D prêt pour le jeu à partir d'une seule Contrôle d'image avec Meshy T2.5. Meshy T2.5 construit le MAILLAGE selon le budget de triangles que vous définissez au lieu de générer un maillage dense puis de le retopologiser ensuite, ce qui permet au résultat d'être directement intégré dans un moteur de jeu. La texturation avec des maps PBR est optionnelle et s'exécute en 2k, 4k ou 8k. Idéal pour transformer des concept arts, des photos de produits et des sculptures en props prêts pour le moteur.",
+        "title": "Meshy T2.5 : De l'image au modèle (topologie intelligente)",
+        "description": "Générez un Modèle 3D prêt pour le jeu à partir d'une seule image avec Meshy T2.5. Meshy T2.5 construit le maillage selon le budget de triangles que vous définissez au lieu de générer un maillage dense puis de le retopologiser ensuite, ce qui permet au résultat d'être directement intégré dans un moteur de jeu. La texturation avec des maps PBR est optionnelle et s'exécute en 2k, 4k ou 8k. Idéal pour transformer des concept arts, des photos de produits et des sculptures en props prêts pour le moteur.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Image en 3D"],
@@ -25211,7 +25211,7 @@
       },
       {
         "name": "api_rodin3d_gen2_5_image_to_3d",
-        "title": "Rodin Gen2.5 : Contrôle d'image vers modèle",
+        "title": "Rodin Gen2.5 : De l'image au modèle",
         "description": "Téléversez des images à vue unique ou multiple pour créer un modèle 3D avec une qualité réglable et une texture améliorée",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -25959,7 +25959,7 @@
     "templates": [
       {
         "name": "api_ideogram_vector_1_image_to_svg",
-        "title": "Ideogram Vector 1 : Contrôle d'image vers SVG",
+        "title": "Ideogram Vector 1 : Image vers SVG",
         "description": "Transformez un bitmap en SVG entièrement modifiable avec Ideogram Vector 1 et enregistrez-le en un seul fichier vectoriel. Idéal pour convertir des logos, des illustrations plates, des motifs et du line art en tracés propres qui restent nets à toute taille, avec un mode détail qui conserve soit de grands blocs de couleur unie, soit des régions de couleur plus fines. Les photographies fonctionnent aussi, mais sont converties en nombreux petits tracés, donc les sources propres avec de grandes zones de couleur unie et des arrière-plans transparents se vectorisent le mieux.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -26317,7 +26317,7 @@
       },
       {
         "name": "api_quiver_arrow2_image_to_svg",
-        "title": "Arrow2 : Contrôle d'image vers SVG",
+        "title": "Arrow2 : Image vers SVG",
         "description": "Convertissez une image matricielle en un vecteur SVG propre et modifiable avec Arrow 2, en prenant une image et en renvoyant une sortie vectorielle. Le modèle produit une géométrie plus propre et une composition plus forte avec moins de points de contrôle. Idéal pour vectoriser des croquis, des logos et des dessins au trait, ou pour préparer des Ressources de marque et de produit évolutives.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -26968,7 +26968,7 @@
       },
       {
         "name": "api_bytedance_seed",
-        "title": "ByteDance: Graine 2.0",
+        "title": "ByteDance: Seed 2.0",
         "description": "Saisissez une image ou une vidéo pour analyse. Recevez une sortie textuelle détaillée décrivant le contenu visuel, le raisonnement et l'extraction d'informations structurées.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -27175,7 +27175,7 @@
       {
         "name": "api_openrouter_gpt5_6_terra",
         "title": "GPT-5.6 Terra",
-        "description": "Décrivez une scène ou un monde à l'aide de GPT-5.6 Terra, un modèle multimodal équilibré qui interprète un Contrôle d'image téléchargé pour guider la narration visuelle et la cohérence stylistique. Idéal pour la construction de mondes, la création de mood boards et le maintien d'une esthétique cohérente dans une série d'œuvres.",
+        "description": "Décrivez une scène ou un monde à l'aide de GPT-5.6 Terra, un modèle multimodal équilibré qui interprète une image téléchargée pour guider la narration visuelle et la cohérence stylistique. Idéal pour la construction de mondes, la création de mood boards et le maintien d'une esthétique cohérente dans une série d'œuvres.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Génération de texte"],
@@ -29668,7 +29668,7 @@
       {
         "name": "api_heygen_avatar_video",
         "title": "HeyGen: Vidéo d'avatar",
-        "description": "Créez une Vidéo d'avatar IA à partir d'un prompt textuel ou d'une Contrôle d'image téléchargée en utilisant la technologie de génération d'avatars de HeyGen, produisant une seule Vidéo de tête parlante. Vous pouvez enregistrer l'ID de l'avatar pour le réutiliser dans de futures Vidéos. Idéal pour les présentateurs numériques personnalisés, la création de contenu sur les Réseaux sociaux et la production Vidéo multilingue sans Enregistrement de talents.",
+        "description": "Créez une Vidéo d'avatar IA à partir d'un prompt textuel ou d'une image téléchargée en utilisant la technologie de génération d'avatars de HeyGen, produisant une seule Vidéo de tête parlante. Vous pouvez enregistrer l'ID de l'avatar pour le réutiliser dans de futures Vidéos. Idéal pour les présentateurs numériques personnalisés, la création de contenu sur les Réseaux sociaux et la production Vidéo multilingue sans Enregistrement de talents.",
         "mediaType": "image",
         "mediaSubtype": "webp",
         "tags": ["API","Synchronisation labiale","Vidéo"],
