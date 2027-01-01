@@ -13392,7 +13392,7 @@
       },
       {
         "name": "api_flux3_max_i2v",
-        "title": "FLUX 3 Máx: imagem para vídeo",
+        "title": "FLUX 3 Max: imagem para vídeo",
         "description": "Anime uma única imagem estática em um clipe de vídeo curto usando o FLUX 3 Max, recebendo uma imagem de entrada e produzindo uma saída de vídeo. Ideal para dar vida a fotos de produtos, retratos e arte conceitual, gerar conteúdo em movimento para mídias sociais e prototipar rapidamente cenas animadas.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -13544,7 +13544,7 @@
       },
       {
         "name": "api_flux3_max_t2v",
-        "title": "FLUX 3 Máx: texto para vídeo",
+        "title": "FLUX 3 Max: texto para vídeo",
         "description": "Gerar um vídeo com áudio sincronizado a partir de um único prompt de texto com o FLUX 3 Max, que raciocina e expande o prompt antes de renderizar. Produz um clip de 5 a 20 segundos em 720p ou 1080p, em qualquer proporção de 9:16 a 21:9, com som ambiente, fala e efeitos criados junto com a imagem e sem necessidade de arquivos de entrada. Ideal para clips conceituais cinematográficos, mockups de anúncios e vídeos sociais que precisam de design de som correspondente.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -15640,7 +15640,7 @@
       },
       {
         "name": "api_pixverse_v6_max_i2v",
-        "title": "PixVerse V6 Máx: imagem para vídeo",
+        "title": "PixVerse V6 Max: imagem para vídeo",
         "description": "Anime uma imagem estática com o PixVerse V6 Max, mantendo a proporção da imagem de entrada e gerando até 15 segundos em até 1080p com uma faixa de áudio nativa opcional. Ideal para dar vida a fotos de produtos, artes de personagens e keyframes para uso em redes sociais e publicidade.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -15719,7 +15719,7 @@
       },
       {
         "name": "api_pixverse_v6_max_t2v",
-        "title": "PixVerse V6 Máx: texto para vídeo",
+        "title": "PixVerse V6 Max: texto para vídeo",
         "description": "Gere vídeos de até 15 segundos em 1080p a partir de um prompt de texto com o PixVerse V6 Max, o nível de maior fidelidade do PixVerse V6, com áudio nativo e direção de múltiplas tomadas em uma única geração. Nenhum arquivo de entrada é obrigatório. Ideal para anúncios sociais, clipes de conceito de produto e narrativa de formato curto.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22280,7 +22280,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_ta2a",
-        "title": "Semente Áudio 1.0: Texto + Áudio para Áudio",
+        "title": "Seed Audio 1.0: Texto + Áudio para Áudio",
         "description": "Envie um clip de áudio de referência e escreva um prompt de texto para clonar a voz em uma nova cena. Gere diálogo, música de fundo e efeitos sonoros com até 3 vozes de referência.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22398,7 +22398,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_t2a",
-        "title": "Semente Áudio 1.0: Texto para Áudio",
+        "title": "Seed Audio 1.0: Texto para Áudio",
         "description": "Insira um prompt de texto para gerar fala, diálogo, música de fundo e efeitos sonoros em um único arquivo de áudio. Descreva vozes, emoção e detalhes da cena para criar áudio com vários falantes de até 2 minutos.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22420,7 +22420,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_ti2a",
-        "title": "Áudio Semente 1.0: Texto + Imagem para Áudio",
+        "title": "Seed Audio 1.0: Texto + Imagem para Áudio",
         "description": "Envie uma imagem de personagem e escreva um prompt de texto para gerar áudio. O modelo deriva a voz da sua imagem e, em seguida, produz fala, ambiente, música de fundo e efeitos sonoros.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -26968,7 +26968,7 @@
       },
       {
         "name": "api_bytedance_seed",
-        "title": "ByteDance: Semente 2.0",
+        "title": "ByteDance: Seed 2.0",
         "description": "Insira uma imagem ou vídeo para análise. Receba uma saída de texto detalhada descrevendo o conteúdo visual, raciocínio e extração de informações estruturadas.",
         "mediaType": "image",
         "mediaSubtype": "webp",
