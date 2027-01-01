@@ -13392,7 +13392,7 @@
       },
       {
         "name": "api_flux3_max_i2v",
-        "title": "FLUX 3 Maks: görüntüden video",
+        "title": "FLUX 3 Max: görüntüden video",
         "description": "FLUX 3 Max kullanarak tek bir hareketsiz görüntüyü kısa bir video klibe dönüştürün; bir giriş görüntüsü alıp bir video çıktısı üretin. Ürün fotoğraflarını, portreleri ve konsept sanatı canlandırmak, sosyal medya hareketli içerikleri oluşturmak ve animasyonlu sahnelerin hızlı prototiplemesi için idealdir.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -13544,7 +13544,7 @@
       },
       {
         "name": "api_flux3_max_t2v",
-        "title": "FLUX 3 Maks: metinden video",
+        "title": "FLUX 3 Max: metinden video",
         "description": "FLUX 3 Max ile tek bir metin isteminden senkronize sesli video oluşturun; istemi oluşturmadan önce akıl yürütür ve genişletir. 5 ila 20 saniyelik, 720p veya 1080p çözünürlükte, 9:16'dan 21:9'a kadar herhangi bir oranda bir klip çıkarır; ortam sesi, konuşma ve efektler görüntüyle birlikte oluşturulur ve girdi dosyası gerekmez. Ses tasarımı eşleşmesi gereken sinematik konsept klipler, reklam maketleri ve sosyal videolar için idealdir.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -15640,7 +15640,7 @@
       },
       {
         "name": "api_pixverse_v6_max_i2v",
-        "title": "PixVerse V6 Maks: görüntüden video",
+        "title": "PixVerse V6 Max: görüntüden video",
         "description": "PixVerse V6 Max ile statik bir görseli canlandırın; giriş görüntüsünün en-boy oranını koruyarak en fazla 15 saniye ve en fazla 1080p çözünürlükte, isteğe bağlı yerel ses parçasıyla oluşturun. Ürün çekimlerini, karakter görsellerini ve ana kareleri sosyal medya ve reklam kullanımı için hayata geçirmek için idealdir.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -15719,7 +15719,7 @@
       },
       {
         "name": "api_pixverse_v6_max_t2v",
-        "title": "PixVerse V6 Maks: metinden video",
+        "title": "PixVerse V6 Max: metinden video",
         "description": "PixVerse V6 Max ile metin isteminden 1080p'de 15 saniyeye kadar video oluşturun. PixVerse V6'nın daha yüksek sadakat katmanı olan bu model, tek bir oluşturmada yerel ses ve çoklu çekim yönetimi sunar. Girdi dosyası gerekli değildir. Sosyal reklamlar, ürün konsept klipleri ve kısa hikâye anlatımı için idealdir.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22280,7 +22280,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_ta2a",
-        "title": "Tohum Ses 1.0: Metin + Sesten Sese",
+        "title": "Seed Audio 1.0: Metin + Sesten Sese",
         "description": "Bir referans ses klibi yükleyin ve sesi yeni bir sahneye klonlamak için bir metin istemi yazın. En fazla 3 referans ses ile diyalog, arka plan müziği ve ses efektleri oluşturun.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22398,7 +22398,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_t2a",
-        "title": "Tohum Ses 1.0: Metinden Sese",
+        "title": "Seed Audio 1.0: Metinden Sese",
         "description": "Bir ses dosyasında konuşma, diyalog, arka plan müziği ve ses efektleri oluşturmak için bir metin istemi girin. 2 dakikaya kadar çok konuşmacılı ses oluşturmak için sesleri, duyguyu ve sahne detaylarını tanımlayın.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22420,7 +22420,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_ti2a",
-        "title": "Tohum Ses 1.0: Metin + Görselden Sese",
+        "title": "Seed Audio 1.0: Metin + Görselden Sese",
         "description": "Bir karakter görseli yükleyin ve ses oluşturmak için bir metin istemi yazın. Model, görselinizden sesi türetir ve ardından konuşma, ortam sesi, arka plan müziği ve ses efektleri üretir.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -26968,7 +26968,7 @@
       },
       {
         "name": "api_bytedance_seed",
-        "title": "ByteDance: Tohum 2.0",
+        "title": "ByteDance: Seed 2.0",
         "description": "Analiz için bir görüntü veya video girin. Görsel içeriği, akıl yürütmeyi ve yapılandırılmış bilgi çıkarımını açıklayan ayrıntılı metin çıktısı alın.",
         "mediaType": "image",
         "mediaSubtype": "webp",

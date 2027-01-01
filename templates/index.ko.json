@@ -22280,7 +22280,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_ta2a",
-        "title": "시드 오디오 1.0: 텍스트 + 오디오를 오디오로",
+        "title": "Seed Audio 1.0: 텍스트 + 오디오를 오디오로",
         "description": "참조 오디오 클립을 업로드하고 텍스트 프롬프트를 작성하여 음성을 새 장면에 복제하세요. 최대 3개의 참조 사운드로 대화, 배경 음악 및 음향 효과를 생성합니다.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22398,7 +22398,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_t2a",
-        "title": "시드 오디오 1.0: 텍스트 기반 오디오 생성",
+        "title": "Seed Audio 1.0: 텍스트 기반 오디오 생성",
         "description": "텍스트 프롬프트를 입력하여 음성, 대화, 배경 음악 및 사운드 효과를 하나의 오디오 파일로 생성합니다. 목소리, 감정 및 장면 세부 정보를 설명하여 최대 2분의 다중 화자 오디오를 생성합니다.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22420,7 +22420,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_ti2a",
-        "title": "시드 오디오 1.0: 텍스트 + 이미지를 오디오로",
+        "title": "Seed Audio 1.0: 텍스트 + 이미지를 오디오로",
         "description": "캐릭터 이미지를 업로드하고 텍스트 프롬프트를 작성하여 오디오를 생성하세요. 모델이 이미지에서 음성을 추출한 후, 음성, 앰비언스, 배경 음악 및 사운드 효과를 생성합니다.",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -26968,7 +26968,7 @@
       },
       {
         "name": "api_bytedance_seed",
-        "title": "ByteDance: 시드 2.0",
+        "title": "ByteDance: Seed 2.0",
         "description": "분석을 위해 이미지나 비디오를 입력하세요. 시각적 콘텐츠, 추론 및 구조화된 정보 추출을 설명하는 상세한 텍스트 출력을 받습니다.",
         "mediaType": "image",
         "mediaSubtype": "webp",

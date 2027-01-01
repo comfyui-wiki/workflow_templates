@@ -5744,7 +5744,7 @@
       "assets": [
         {
           "filename": "index.ar.json",
-          "sha256": "299a81250a9a6a8f04ce37d5a783332fe9a27eaba9f32958d74e736e06c71338"
+          "sha256": "2f95f42f40b463d86ad8b554f5b5bc43730ccae440e4e31554469706c7008a29"
         }
       ],
       "cdn": {
@@ -5772,7 +5772,7 @@
       "assets": [
         {
           "filename": "index.es.json",
-          "sha256": "99801b75c00e692f70aecd54d60ac77da6106b52a18cfa96074aebfa9d4e9c41"
+          "sha256": "35c875542d5f59e78786563954a404d4e36162b9cd923f6c465e6ad4067cd1fb"
         }
       ],
       "cdn": {
@@ -5786,7 +5786,7 @@
       "assets": [
         {
           "filename": "index.fa.json",
-          "sha256": "33a941885815905e7520ecf79db710b1643b393aea9ddae5aa7cf073f99e3815"
+          "sha256": "d62d9f80bcb5aa2240130038a3b40f7605f278bd5967b892a92b98d3cb90063d"
         }
       ],
       "cdn": {
@@ -5842,7 +5842,7 @@
       "assets": [
         {
           "filename": "index.ja.json",
-          "sha256": "c2ebc72730fc3a971f989c129fa8e55160f9e647e4b6195fa08e69ca3b778a87"
+          "sha256": "ac0174745fb48ee58303639d832beb2e93f105613290705151ff568804452f95"
         }
       ],
       "cdn": {
@@ -5856,7 +5856,7 @@
       "assets": [
         {
           "filename": "index.ko.json",
-          "sha256": "66ca2e2ed28029c7daf6ab830b5b2c278ff483221dfd4f8f214692e3145df374"
+          "sha256": "35c559aebb34cc519fe7d59f4fe010aca386978a0f0382e7c43d3aa4c703f8f8"
         }
       ],
       "cdn": {
@@ -5884,7 +5884,7 @@
       "assets": [
         {
           "filename": "index.pt-BR.json",
-          "sha256": "5ceba08feffba1da07c56ce7639634760d8b15d0e040db8e8f7ffd18b736641d"
+          "sha256": "e99ccef430559df32c1adb978cd1f6dfdcfdc9839b33f4461f8ef0accfcc62e2"
         }
       ],
       "cdn": {
@@ -5898,7 +5898,7 @@
       "assets": [
         {
           "filename": "index.ru.json",
-          "sha256": "611e2f2ec496c59dedb2047c84e879da5f61ed3c8e5301141fc26988bc8d7f11"
+          "sha256": "8e7846a6e14f6717cadb84959aa1fca60b16e36f5dd0284ca607fac4d66bcd6b"
         }
       ],
       "cdn": {
@@ -5926,7 +5926,7 @@
       "assets": [
         {
           "filename": "index.tr.json",
-          "sha256": "0f5ef5ec4fb4e0bbcbf099f62809432a8f3c1a74d2019bf5276e9bec14674394"
+          "sha256": "4061ed85226dd44f1de82f892e5788dc3911e4871bd321d64e146e3680684c0e"
         }
       ],
       "cdn": {

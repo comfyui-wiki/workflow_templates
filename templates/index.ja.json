@@ -22280,7 +22280,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_ta2a",
-        "title": "シードオーディオ 1.0：テキスト+オーディオからオーディオへ",
+        "title": "Seed Audio 1.0：テキスト+オーディオからオーディオへ",
         "description": "参照オーディオクリップをアップロードし、テキストプロンプトを書いて、新しいシーンに声をクローンします。最大3つの参照サウンドで、ダイアログ、背景音楽、効果音を生成します。",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22398,7 +22398,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_t2a",
-        "title": "シードオーディオ 1.0：テキストから音声生成",
+        "title": "Seed Audio 1.0：テキストから音声生成",
         "description": "テキストプロンプトを入力して、音声、対話、背景音楽、サウンド効果を1つのオーディオファイルに生成します。声、感情、シーンの詳細を説明して、最大2分間のマルチスピーカーオーディオを作成します。",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -22420,7 +22420,7 @@
       },
       {
         "name": "api_bytedance_seed_audio1_0_ti2a",
-        "title": "シードオーディオ 1.0：テキスト + 画像からオーディオへ",
+        "title": "Seed Audio 1.0：テキスト + 画像からオーディオへ",
         "description": "キャラクター画像をアップロードし、テキストプロンプトを入力してオーディオを生成します。モデルは画像から声を抽出し、音声、アンビエンス、背景音楽、サウンドエフェクトを生成します。",
         "mediaType": "image",
         "mediaSubtype": "webp",
@@ -26968,7 +26968,7 @@
       },
       {
         "name": "api_bytedance_seed",
-        "title": "ByteDance: シード 2.0",
+        "title": "ByteDance: Seed 2.0",
         "description": "分析用に画像または動画を入力します。視覚コンテンツ、推論、構造化情報抽出を説明する詳細なテキスト出力を受け取ります。",
         "mediaType": "image",
         "mediaSubtype": "webp",
